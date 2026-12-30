@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Положение и показатели — Chess Draw Manager</title>
+<meta name="description" content="Кто на каком месте и почему.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header>
+<button id="menu" aria-expanded="false" aria-controls="nav">Разделы</button>
+<a class="brand" href="./">Chess Draw Manager</a>
+<div class="search"><input id="q" type="search" placeholder="Поиск по руководству" aria-label="Поиск по руководству" autocomplete="off"><div id="found" hidden></div></div>
+<a class="out" href="guide.pdf">PDF</a>
+<a class="out" href="https://github.com/AleksanderNekr/ChessDrawManager-Releases/releases/latest">Скачать программу</a>
+</header>
+<div class="frame">
+<nav id="nav" aria-label="Разделы"><h2>Начало</h2><ul><li><a href="./">Главная</a></li><li><a href="install.html">Установка и первый запуск</a></li><li><a href="create.html">Создать турнир</a></li></ul><h2>Обычный турнир</h2><ul><li><a href="entrants.html">Внести участников</a></li><li><a href="teams.html">Команды и составы</a></li><li><a href="groups.html">Группы и зачёты</a></li><li><a href="round-robin.html">Круговой турнир</a></li><li><a href="swiss.html">Швейцарская система</a></li><li><a href="results.html">Результаты тура</a></li><li><a href="team-match.html">Командный матч</a></li><li><a href="standings.html" aria-current=page>Положение и показатели</a></li><li><a href="print.html">Печать и отчёты</a></li><li><a href="finish.html">Завершить турнир</a></li></ul><h2>Кого-то нет</h2><ul><li><a href="absence.html">Кого нет: что нажать</a></li><li><a href="absent-before.html">Не пришёл до жеребьёвки</a></li><li><a href="no-show.html">Не явился на партию</a></li><li><a href="late-swiss.html">Опоздал: швейцарская система</a></li><li><a href="late-round-robin.html">Опоздал: круговая система</a></li><li><a href="skip-round.html">Пропускает тур</a></li><li><a href="withdraw.html">Выбыл из турнира</a></li><li><a href="return.html">Вернуть в турнир</a></li><li><a href="delete.html">Удалить участника</a></li><li><a href="team-absence.html">Отсутствия в командном турнире</a></li></ul><h2>Ошибки и правки</h2><ul><li><a href="past-result.html">Ошибка в прошлом туре</a></li><li><a href="cancel-round.html">Отменить жеребьёвку или тур</a></li><li><a href="edit-pairs.html">Поменять соперников или цвета</a></li><li><a href="history.html">История и откат</a></li><li><a href="questions.html">Жёлтая полоса и «Вопросы»</a></li><li><a href="backup.html">Компьютер сломался или файл пропал</a></li></ul><h2>Особые случаи</h2><ul><li><a href="bye.html">Bye: участник без соперника</a></li><li><a href="playoffs.html">Поровну на призовом месте</a></li><li><a href="few-players.html">Мало участников</a></li><li><a href="subgroups.html">Большие группы с подгруппами</a></li></ul></nav>
+<main id="content">
+<h1>Положение и показатели</h1>
+<p class="lead">Кто на каком месте и почему.</p>
+<p>Раздел «Положение» пересчитывается после каждого результата. Список слева <span class="keep">вверху <b class="n" aria-label="номер 1 на снимке">1</b></span> показывает места после любого прошлого тура.</p>
+<figure class="window"><a href="img/standings.png"><img src="img/standings.png" width="997" height="621" alt="Положение после пяти туров" loading="lazy"></a><figcaption>Положение после пяти туров</figcaption></figure>
+<h2 id="как-определяются-места">Как определяются места</h2>
+<p>Сначала сравнивают очки. Если они равны, смотрят показатели по порядку столбцов. Если равны и показатели, место делят, например «6–7».</p>
+<div class="table"><table><thead><tr><th>Показатель</th><th>Что это</th></tr></thead><tbody><tr><td>Бухгольц</td><td>сумма очков всех соперников. Чем сильнее были соперники, тем он больше</td></tr><tr><td>Бергер</td><td>очки тех, кого вы обыграли, и половина очков тех, с кем сыграли вничью</td></tr><tr><td>Личная встреча (ЛВ)</td><td>очки в партиях между теми, у кого поровну</td></tr></tbody></table></div>
+<p>Наведите мышь на число, и программа покажет, из чего оно сложилось. Туры без игры считаются в швейцарке по особым правилам FIDE, поэтому Бухгольц может не совпасть с простой суммой очков соперников.</p>
+<p>Набор и порядок показателей меняются в разделе «Турнир», даже если турнир уже идёт. Места пересчитаются сразу, но регламент лучше не менять после начала.</p>
+<h2 id="кто-с-кем-играл">Кто с кем играл</h2>
+<p>Раздел «Все туры», переключатель «Кросс-таблица». В клетке стоит номер соперника, цвет и результат: <kbd>5Ч 1</kbd> значит, что участник играл с № 5 чёрными и выиграл.</p>
+<figure class="window"><a href="img/swiss-cross.png"><img src="img/swiss-cross.png" width="997" height="621" alt="Кросс-таблица швейцарского турнира" loading="lazy"></a><figcaption>Кросс-таблица швейцарского турнира</figcaption></figure>
+<h2 id="командный-и-личный-зачёт">Командный и личный зачёт</h2>
+<p>Если в турнире есть команды или группы, над таблицей появляются <span class="keep">переключатели <b class="n" aria-label="номер 1 на снимке">1</b></span> <b class="n" aria-label="номер 2 на <span class="keep">снимке">2</b> <b class="n" aria-label="номер 3 на снимке">3</b>.</span></p>
+<figure class="window"><a href="img/standings-overall.png"><img src="img/standings-overall.png" width="997" height="621" alt="Личный зачёт, общий и по группам, и командный зачёт" loading="lazy"></a><figcaption>Личный зачёт, общий и по группам, и командный зачёт</figcaption></figure>
+<p>Если на призовом месте оказались двое, читайте <a href="playoffs.html">«Поровну на призовом месте»</a>.</p>
+<div class="steps"><a class="prev" href="team-match.html"><span>Назад</span>Командный матч</a><a class="next" href="print.html"><span>Дальше</span>Печать и отчёты</a></div>
+<footer>Руководство для версии 1.1.0. Имена на снимках выдуманы.</footer>
+</main>
+</div>
+<script src="search.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

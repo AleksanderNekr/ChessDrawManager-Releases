@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Большие группы с подгруппами — Chess Draw Manager</title>
+<meta name="description" content="Например, мальчики и девочки играют отдельно, а внутри них свои места по возрастам.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header>
+<button id="menu" aria-expanded="false" aria-controls="nav">Разделы</button>
+<a class="brand" href="./">Chess Draw Manager</a>
+<div class="search"><input id="q" type="search" placeholder="Поиск по руководству" aria-label="Поиск по руководству" autocomplete="off"><div id="found" hidden></div></div>
+<a class="out" href="guide.pdf">PDF</a>
+<a class="out" href="https://github.com/AleksanderNekr/ChessDrawManager-Releases/releases/latest">Скачать программу</a>
+</header>
+<div class="frame">
+<nav id="nav" aria-label="Разделы"><h2>Начало</h2><ul><li><a href="./">Главная</a></li><li><a href="install.html">Установка и первый запуск</a></li><li><a href="create.html">Создать турнир</a></li></ul><h2>Обычный турнир</h2><ul><li><a href="entrants.html">Внести участников</a></li><li><a href="teams.html">Команды и составы</a></li><li><a href="groups.html">Группы и зачёты</a></li><li><a href="round-robin.html">Круговой турнир</a></li><li><a href="swiss.html">Швейцарская система</a></li><li><a href="results.html">Результаты тура</a></li><li><a href="team-match.html">Командный матч</a></li><li><a href="standings.html">Положение и показатели</a></li><li><a href="print.html">Печать и отчёты</a></li><li><a href="finish.html">Завершить турнир</a></li></ul><h2>Кого-то нет</h2><ul><li><a href="absence.html">Кого нет: что нажать</a></li><li><a href="absent-before.html">Не пришёл до жеребьёвки</a></li><li><a href="no-show.html">Не явился на партию</a></li><li><a href="late-swiss.html">Опоздал: швейцарская система</a></li><li><a href="late-round-robin.html">Опоздал: круговая система</a></li><li><a href="skip-round.html">Пропускает тур</a></li><li><a href="withdraw.html">Выбыл из турнира</a></li><li><a href="return.html">Вернуть в турнир</a></li><li><a href="delete.html">Удалить участника</a></li><li><a href="team-absence.html">Отсутствия в командном турнире</a></li></ul><h2>Ошибки и правки</h2><ul><li><a href="past-result.html">Ошибка в прошлом туре</a></li><li><a href="cancel-round.html">Отменить жеребьёвку или тур</a></li><li><a href="edit-pairs.html">Поменять соперников или цвета</a></li><li><a href="history.html">История и откат</a></li><li><a href="questions.html">Жёлтая полоса и «Вопросы»</a></li><li><a href="backup.html">Компьютер сломался или файл пропал</a></li></ul><h2>Особые случаи</h2><ul><li><a href="bye.html">Bye: участник без соперника</a></li><li><a href="playoffs.html">Поровну на призовом месте</a></li><li><a href="few-players.html">Мало участников</a></li><li><a href="subgroups.html" aria-current=page>Большие группы с подгруппами</a></li></ul></nav>
+<main id="content">
+<h1>Большие группы с подгруппами</h1>
+<p class="lead">Например, мальчики и девочки играют отдельно, а внутри них свои места по возрастам.</p>
+<div class="short"><p><strong>Коротко.</strong> Отдельный турнир на каждую большую группу с одним названием и разными подзаголовками. Возраста внутри него сделайте группами общего турнира.</p></div>
+<h2 id="пример">Пример</h2>
+<div class="table"><table><thead><tr><th>Турнир</th><th>Подзаголовок</th><th>Группы внутри</th></tr></thead><tbody><tr><td>Первенство района</td><td>Мальчики</td><td>до 11 лет, до 13 лет</td></tr><tr><td>Первенство района</td><td>Девочки</td><td>до 11 лет, до 13 лет</td></tr></tbody></table></div>
+<h2 id="что-сделать">Что сделать</h2>
+<ol><li>Создайте первый турнир: <span class="keep">название <b class="n" aria-label="номер 1 на снимке">1</b></span> общее, в <span class="keep">подзаголовке <b class="n" aria-label="номер 2 на снимке">2</b></span> большая группа.</li></ol>
+<figure class="dialog"><a href="img/sub-wizard.png"><img src="img/sub-wizard.png" width="757" height="561" alt="Подзаголовок различает турниры" loading="lazy"></a><figcaption>Подзаголовок различает турниры</figcaption></figure>
+<ol start="2"><li>На шаге «Группы» добавьте подгруппы и оставьте «Общий турнир, зачёт по группам».</li><li>Создайте второй турнир. Быстрее всего щёлкнуть по первому правой кнопкой, выбрать «Копия как шаблон» и поменять подзаголовок.</li><li>Внесите участников в каждый турнир.</li></ol>
+<p>Оба турнира открыты во вкладках, между ними можно переключаться в любой <span class="keep">момент <b class="n" aria-label="номер 1 на снимке">1</b></span> <b class="n" aria-label="номер 2 на снимке">2</b>.</p>
+<figure class="window"><a href="img/sub-tabs.png"><img src="img/sub-tabs.png" width="997" height="621" alt="Два турнира рядом" loading="lazy"></a><figcaption>Два турнира рядом</figcaption></figure>
+<h2 id="что-получится">Что получится</h2>
+<ul><li>Пары в каждом турнире свои, туры не ждут друг друга.</li><li>Внутри турнира подгруппы играют вместе, а места считаются и общие, и по подгруппам.</li><li>Подзаголовок печатается на каждом листе и входит в имя файла, поэтому листы и файлы не перепутаются.</li></ul>
+<div class="note"><p>Если подгруппы не нужны, хватит одного турнира с <a href="groups.html">раздельными группами</a>.</p></div>
+<div class="steps"><a class="prev" href="few-players.html"><span>Назад</span>Мало участников</a></div>
+<footer>Руководство для версии 1.1.0. Имена на снимках выдуманы.</footer>
+</main>
+</div>
+<script src="search.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

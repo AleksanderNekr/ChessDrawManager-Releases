@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Жёлтая полоса и «Вопросы» — Chess Draw Manager</title>
+<meta name="description" content="Программа напоминает о том, что вы не решили.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header>
+<button id="menu" aria-expanded="false" aria-controls="nav">Разделы</button>
+<a class="brand" href="./">Chess Draw Manager</a>
+<div class="search"><input id="q" type="search" placeholder="Поиск по руководству" aria-label="Поиск по руководству" autocomplete="off"><div id="found" hidden></div></div>
+<a class="out" href="guide.pdf">PDF</a>
+<a class="out" href="https://github.com/AleksanderNekr/ChessDrawManager-Releases/releases/latest">Скачать программу</a>
+</header>
+<div class="frame">
+<nav id="nav" aria-label="Разделы"><h2>Начало</h2><ul><li><a href="./">Главная</a></li><li><a href="install.html">Установка и первый запуск</a></li><li><a href="create.html">Создать турнир</a></li></ul><h2>Обычный турнир</h2><ul><li><a href="entrants.html">Внести участников</a></li><li><a href="teams.html">Команды и составы</a></li><li><a href="groups.html">Группы и зачёты</a></li><li><a href="round-robin.html">Круговой турнир</a></li><li><a href="swiss.html">Швейцарская система</a></li><li><a href="results.html">Результаты тура</a></li><li><a href="team-match.html">Командный матч</a></li><li><a href="standings.html">Положение и показатели</a></li><li><a href="print.html">Печать и отчёты</a></li><li><a href="finish.html">Завершить турнир</a></li></ul><h2>Кого-то нет</h2><ul><li><a href="absence.html">Кого нет: что нажать</a></li><li><a href="absent-before.html">Не пришёл до жеребьёвки</a></li><li><a href="no-show.html">Не явился на партию</a></li><li><a href="late-swiss.html">Опоздал: швейцарская система</a></li><li><a href="late-round-robin.html">Опоздал: круговая система</a></li><li><a href="skip-round.html">Пропускает тур</a></li><li><a href="withdraw.html">Выбыл из турнира</a></li><li><a href="return.html">Вернуть в турнир</a></li><li><a href="delete.html">Удалить участника</a></li><li><a href="team-absence.html">Отсутствия в командном турнире</a></li></ul><h2>Ошибки и правки</h2><ul><li><a href="past-result.html">Ошибка в прошлом туре</a></li><li><a href="cancel-round.html">Отменить жеребьёвку или тур</a></li><li><a href="edit-pairs.html">Поменять соперников или цвета</a></li><li><a href="history.html">История и откат</a></li><li><a href="questions.html" aria-current=page>Жёлтая полоса и «Вопросы»</a></li><li><a href="backup.html">Компьютер сломался или файл пропал</a></li></ul><h2>Особые случаи</h2><ul><li><a href="bye.html">Bye: участник без соперника</a></li><li><a href="playoffs.html">Поровну на призовом месте</a></li><li><a href="few-players.html">Мало участников</a></li><li><a href="subgroups.html">Большие группы с подгруппами</a></li></ul></nav>
+<main id="content">
+<h1>Жёлтая полоса и «Вопросы»</h1>
+<p class="lead">Программа напоминает о том, что вы не решили.</p>
+<p>Если над экраном появилась жёлтая полоса, что-то ждёт вашего решения. То же самое хранится в панели <span class="keep">«Вопросы» <b class="n" aria-label="номер 1 на снимке">1</b></span> справа вверху, а число на кнопке показывает, сколько вопросов осталось.</p>
+<figure class="window"><a href="img/questions-panel.png"><img src="img/questions-panel.png" width="997" height="621" alt="Опоздавшего начали добавлять, но окно закрыли" loading="lazy"></a><figcaption>Опоздавшего начали добавлять, но окно закрыли</figcaption></figure>
+<ul><li><span class="keep"><strong>«Решить…»</strong> <b class="n" aria-label="номер 2 на снимке">2</b></span> вернёт к тому окну, которое вы закрыли. Всё введённое сохранилось, пока турнир открыт.</li><li><strong>«Оставить как <span class="keep">есть»</strong> <b class="n" aria-label="номер 3 на снимке">3</b></span> уберёт напоминание. Вопрос уйдёт вниз панели, оттуда его можно вернуть.</li><li><strong>Крестик</strong> на полосе прячет только полосу, вопрос останется в панели.</li></ul>
+<h2 id="о-чём-бывают-вопросы">О чём бывают вопросы</h2>
+<div class="table"><table><thead><tr><th>Вопрос</th><th>Что делать</th></tr></thead><tbody><tr><td>Опоздавший не добавлен</td><td><a href="late-swiss.html">решить, как он вступает в турнир</a></td></tr><tr><td>Участник не возвращён</td><td><a href="return.html">решить, что он получит за текущий тур</a></td></tr><tr><td>Делёж призового места</td><td><a href="playoffs.html">доп. встречи, жребий или оставить</a></td></tr><tr><td>Доп. встречи без результатов</td><td>внести результаты или удалить встречи</td></tr><tr><td>Категория без победителя</td><td><a href="finish.html#kategorii">выбрать победителя</a></td></tr></tbody></table></div>
+<p>Вопросы не мешают играть. Завершить турнир с нерешённым местом тоже можно.</p>
+<div class="steps"><a class="prev" href="history.html"><span>Назад</span>История и откат</a><a class="next" href="backup.html"><span>Дальше</span>Компьютер сломался или файл пропал</a></div>
+<footer>Руководство для версии 1.1.0. Имена на снимках выдуманы.</footer>
+</main>
+</div>
+<script src="search.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

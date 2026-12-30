@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кого нет: что нажать — Chess Draw Manager</title>
+<meta name="description" content="Шпаргалка: момент турнира, действие и очки.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header>
+<button id="menu" aria-expanded="false" aria-controls="nav">Разделы</button>
+<a class="brand" href="./">Chess Draw Manager</a>
+<div class="search"><input id="q" type="search" placeholder="Поиск по руководству" aria-label="Поиск по руководству" autocomplete="off"><div id="found" hidden></div></div>
+<a class="out" href="guide.pdf">PDF</a>
+<a class="out" href="https://github.com/AleksanderNekr/ChessDrawManager-Releases/releases/latest">Скачать программу</a>
+</header>
+<div class="frame">
+<nav id="nav" aria-label="Разделы"><h2>Начало</h2><ul><li><a href="./">Главная</a></li><li><a href="install.html">Установка и первый запуск</a></li><li><a href="create.html">Создать турнир</a></li></ul><h2>Обычный турнир</h2><ul><li><a href="entrants.html">Внести участников</a></li><li><a href="teams.html">Команды и составы</a></li><li><a href="groups.html">Группы и зачёты</a></li><li><a href="round-robin.html">Круговой турнир</a></li><li><a href="swiss.html">Швейцарская система</a></li><li><a href="results.html">Результаты тура</a></li><li><a href="team-match.html">Командный матч</a></li><li><a href="standings.html">Положение и показатели</a></li><li><a href="print.html">Печать и отчёты</a></li><li><a href="finish.html">Завершить турнир</a></li></ul><h2>Кого-то нет</h2><ul><li><a href="absence.html" aria-current=page>Кого нет: что нажать</a></li><li><a href="absent-before.html">Не пришёл до жеребьёвки</a></li><li><a href="no-show.html">Не явился на партию</a></li><li><a href="late-swiss.html">Опоздал: швейцарская система</a></li><li><a href="late-round-robin.html">Опоздал: круговая система</a></li><li><a href="skip-round.html">Пропускает тур</a></li><li><a href="withdraw.html">Выбыл из турнира</a></li><li><a href="return.html">Вернуть в турнир</a></li><li><a href="delete.html">Удалить участника</a></li><li><a href="team-absence.html">Отсутствия в командном турнире</a></li></ul><h2>Ошибки и правки</h2><ul><li><a href="past-result.html">Ошибка в прошлом туре</a></li><li><a href="cancel-round.html">Отменить жеребьёвку или тур</a></li><li><a href="edit-pairs.html">Поменять соперников или цвета</a></li><li><a href="history.html">История и откат</a></li><li><a href="questions.html">Жёлтая полоса и «Вопросы»</a></li><li><a href="backup.html">Компьютер сломался или файл пропал</a></li></ul><h2>Особые случаи</h2><ul><li><a href="bye.html">Bye: участник без соперника</a></li><li><a href="playoffs.html">Поровну на призовом месте</a></li><li><a href="few-players.html">Мало участников</a></li><li><a href="subgroups.html">Большие группы с подгруппами</a></li></ul></nav>
+<main id="content">
+<h1>Кого нет: что нажать</h1>
+<p class="lead">Шпаргалка: момент турнира, действие и очки.</p>
+<p>Главный вопрос всегда один: <strong>вернётся ли участник?</strong> Если да, это неявка или пропуск тура. Если нет, он выбыл. Ошибиться не страшно, любое решение можно отменить.</p>
+<h2 id="швейцарская-система">Швейцарская система</h2>
+<div class="table"><table><thead><tr><th>Когда</th><th>Что сделать</th><th>Участнику</th><th>Сопернику</th></tr></thead><tbody><tr><td>Не пришёл, пар ещё нет</td><td><a href="absent-before.html">«Не явился»</a></td><td>не играет, пока не нажмёте «Пришёл»</td><td>ничего не меняется</td></tr><tr><td>Пары составлены, а его нет</td><td><a href="no-show.html">«Неявка в туре»</a></td><td>0, знак «−»</td><td>1, знак «+»</td></tr><tr><td>Предупредил до жеребьёвки тура</td><td><a href="skip-round.html">снять галочку</a> перед туром</td><td>0 или 0,5, решаете вы</td><td>пары составятся без него</td></tr><tr><td>Предупредил после жеребьёвки</td><td><a href="skip-round.html">«Пропускает тур…»</a></td><td>0, 0,5 или 1, решаете вы</td><td>1, знак «+»</td></tr><tr><td>Ушёл совсем</td><td><a href="withdraw.html">«Выбыл…»</a></td><td>сыгранное остаётся</td><td>«+» в текущем туре, если партия не сыграна</td></tr><tr><td>Пришёл новый, турнир идёт</td><td><a href="late-swiss.html">«Опоздавший…»</a></td><td>0 за прошлые туры, за текущий решаете вы</td><td>зависит от вашего выбора</td></tr><tr><td>Вернулся</td><td><a href="return.html">«Вернуть в турнир»</a></td><td>0 за пропущенные туры, за текущий решаете вы</td><td>прошлые «+» остаются</td></tr></tbody></table></div>
+<h2 id="круговая-система">Круговая система</h2>
+<div class="table"><table><thead><tr><th>Когда</th><th>Что сделать</th><th>Участнику</th><th>Соперникам</th></tr></thead><tbody><tr><td>Не пришёл, жребия ещё не было</td><td><a href="absent-before.html">«Не явился»</a></td><td>в таблицу не попадает</td><td>ничего не меняется</td></tr><tr><td>Не явился на партию</td><td><a href="no-show.html">«Неявка в туре»</a></td><td>0, знак «−»</td><td>1, знак «+»</td></tr><tr><td>Предупредил о пропуске, даже заранее</td><td><a href="skip-round.html">«Пропускает тур…»</a></td><td>0, 0,5 или 1, решаете вы</td><td>1, знак «+»</td></tr><tr><td>Ушёл, сыграв меньше половины</td><td><a href="withdraw.html">«Выбыл…»</a></td><td>обычно все его партии не в зачёте</td><td>очки от партий с ним снимаются у всех</td></tr><tr><td>Ушёл, сыграв половину или больше</td><td><a href="withdraw.html">«Выбыл…»</a></td><td>сыгранное остаётся</td><td>«+» за каждую несыгранную партию</td></tr><tr><td>Пришёл новый</td><td><a href="late-round-robin.html">«Опоздавший…»</a></td><td>занимает свободный номер</td><td>«+» за пропущенные партии, или их доигрывают</td></tr><tr><td>Вернулся</td><td><a href="return.html">«Вернуть в турнир»</a></td><td>сыгранное снова в зачёте</td><td>будущие партии снова играются</td></tr></tbody></table></div>
+<h2 id="где-эти-действия">Где эти действия</h2>
+<ul><li><strong>До жеребьёвки</strong>: раздел «Участники», кнопка «Исключить…».</li><li><strong>Во время тура</strong>: правая кнопка на фамилии прямо в списке пар.</li><li><strong>Между турами</strong>: раздел «Участники», правая кнопка на фамилии. В швейцарке ещё и окно «Кто играет» перед каждым туром.</li></ul>
+<div class="note"><p><strong>Удалять участника не нужно.</strong> Выбывшего программа и так больше не ставит в пары, а с листа его убирает <a href="print.html">одна галочка</a>. Удаление нужно редко, и о нём есть <a href="delete.html">отдельная страница</a>.</p></div>
+<div class="steps"><a class="prev" href="finish.html"><span>Назад</span>Завершить турнир</a><a class="next" href="absent-before.html"><span>Дальше</span>Не пришёл до жеребьёвки</a></div>
+<footer>Руководство для версии 1.1.0. Имена на снимках выдуманы.</footer>
+</main>
+</div>
+<script src="search.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Группы и зачёты — Chess Draw Manager</title>
+<meta name="description" content="Возрастные группы: общий турнир с местами по группам или раздельная игра.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header>
+<button id="menu" aria-expanded="false" aria-controls="nav">Разделы</button>
+<a class="brand" href="./">Chess Draw Manager</a>
+<div class="search"><input id="q" type="search" placeholder="Поиск по руководству" aria-label="Поиск по руководству" autocomplete="off"><div id="found" hidden></div></div>
+<a class="out" href="guide.pdf">PDF</a>
+<a class="out" href="https://github.com/AleksanderNekr/ChessDrawManager-Releases/releases/latest">Скачать программу</a>
+</header>
+<div class="frame">
+<nav id="nav" aria-label="Разделы"><h2>Начало</h2><ul><li><a href="./">Главная</a></li><li><a href="install.html">Установка и первый запуск</a></li><li><a href="create.html">Создать турнир</a></li></ul><h2>Обычный турнир</h2><ul><li><a href="entrants.html">Внести участников</a></li><li><a href="teams.html">Команды и составы</a></li><li><a href="groups.html" aria-current=page>Группы и зачёты</a></li><li><a href="round-robin.html">Круговой турнир</a></li><li><a href="swiss.html">Швейцарская система</a></li><li><a href="results.html">Результаты тура</a></li><li><a href="team-match.html">Командный матч</a></li><li><a href="standings.html">Положение и показатели</a></li><li><a href="print.html">Печать и отчёты</a></li><li><a href="finish.html">Завершить турнир</a></li></ul><h2>Кого-то нет</h2><ul><li><a href="absence.html">Кого нет: что нажать</a></li><li><a href="absent-before.html">Не пришёл до жеребьёвки</a></li><li><a href="no-show.html">Не явился на партию</a></li><li><a href="late-swiss.html">Опоздал: швейцарская система</a></li><li><a href="late-round-robin.html">Опоздал: круговая система</a></li><li><a href="skip-round.html">Пропускает тур</a></li><li><a href="withdraw.html">Выбыл из турнира</a></li><li><a href="return.html">Вернуть в турнир</a></li><li><a href="delete.html">Удалить участника</a></li><li><a href="team-absence.html">Отсутствия в командном турнире</a></li></ul><h2>Ошибки и правки</h2><ul><li><a href="past-result.html">Ошибка в прошлом туре</a></li><li><a href="cancel-round.html">Отменить жеребьёвку или тур</a></li><li><a href="edit-pairs.html">Поменять соперников или цвета</a></li><li><a href="history.html">История и откат</a></li><li><a href="questions.html">Жёлтая полоса и «Вопросы»</a></li><li><a href="backup.html">Компьютер сломался или файл пропал</a></li></ul><h2>Особые случаи</h2><ul><li><a href="bye.html">Bye: участник без соперника</a></li><li><a href="playoffs.html">Поровну на призовом месте</a></li><li><a href="few-players.html">Мало участников</a></li><li><a href="subgroups.html">Большие группы с подгруппами</a></li></ul></nav>
+<main id="content">
+<h1>Группы и зачёты</h1>
+<p class="lead">Возрастные группы: общий турнир с местами по группам или раздельная игра.</p>
+<p>Прежде чем создавать группы, ответьте на один вопрос: играют ли участники разных групп между собой?</p>
+<div class="table"><table><thead><tr><th>Играют между собой?</th><th>Что выбрать</th></tr></thead><tbody><tr><td>Да, турнир один, но награждаем по группам</td><td>«Общий турнир, зачёт по группам»</td></tr><tr><td>Нет, у каждой группы свои туры</td><td>«Раздельно: свои туры и места»</td></tr><tr><td>Группы большие и внутри них ещё подгруппы</td><td>отдельный турнир на каждую группу, см. <a href="subgroups.html">«Большие группы с подгруппами»</a></td></tr><tr><td>Нужно только наградить, например лучшую девочку</td><td><a href="finish.html#kategorii">категории</a>, группы не нужны</td></tr></tbody></table></div>
+<h2 id="создать-группы">Создать группы</h2>
+<ol><li>В разделе «Группы» нажмите «Новая группа…».</li><li>Впишите <span class="keep">название <b class="n" aria-label="номер 1 на снимке">1</b>.</span></li><li>Задайте <span class="keep">правила <b class="n" aria-label="номер 2 на снимке">2</b>:</span> год рождения, пол или разряд. Если правил нет, участников распределите вручную.</li><li>Нажмите <span class="keep">«Добавить» <b class="n" aria-label="номер 3 на снимке">3</b>.</span></li></ol>
+<figure class="dialog"><a href="img/group-window.png"><img src="img/group-window.png" width="479" height="396" alt="Группа «До 13 лет»: родились не раньше 2014 года" loading="lazy"></a><figcaption>Группа «До 13 лет»: родились не раньше 2014 года</figcaption></figure>
+<h2 id="распределить-участников">Распределить участников</h2>
+<p>Нажмите «Распределить по <span class="keep">правилам» <b class="n" aria-label="номер 1 на снимке">1</b>.</span> Рядом видно, сколько человек попадёт в каждую группу. Там же выберите, как группы <span class="keep">играют <b class="n" aria-label="номер 2 на снимке">2</b>.</span></p>
+<figure class="window"><a href="img/groups-two.png"><img src="img/groups-two.png" width="997" height="621" alt="Две группы с правилами" loading="lazy"></a><figcaption>Две группы с правилами</figcaption></figure>
+<p>Кого-то нужно перевести в другую группу? Измените её в столбце «Группа» в разделе «Участники». Программа не мешает, но подсветит жёлтым того, кто не подходит под <span class="keep">правила <b class="n" aria-label="номер 1 на снимке">1</b>.</span></p>
+<figure class="window"><a href="img/groups-mismatch.png"><img src="img/groups-mismatch.png" width="997" height="621" alt="Участник 2012 года в группе «До 13 лет» подсвечен" loading="lazy"></a><figcaption>Участник 2012 года в группе «До 13 лет» подсвечен</figcaption></figure>
+<h2 id="общий-турнир-места-по-группам">Общий турнир, места по группам</h2>
+<p>Жеребьёвка одна на всех. В разделе «Положение» переключайте «Общий» и «По <span class="keep">группам» <b class="n" aria-label="номер 1 на снимке">1</b>:</span> места в каждой группе считаются отдельно.</p>
+<figure class="window"><a href="img/standings-groups.png"><img src="img/standings-groups.png" width="997" height="621" alt="Положение по группам" loading="lazy"></a><figcaption>Положение по группам</figcaption></figure>
+<h2 id="раздельная-игра">Раздельная игра</h2>
+<p>У каждой группы свои туры, свои пары и своё положение. Группы переключаются вкладками над <span class="keep">таблицей <b class="n" aria-label="номер 1 на снимке">1</b>.</span></p>
+<figure class="window"><a href="img/separate-round.png"><img src="img/separate-round.png" width="997" height="621" alt="Вкладки групп на экране тура" loading="lazy"></a><figcaption>Вкладки групп на экране тура</figcaption></figure>
+<p>Группы не ждут друг друга:</p>
+<ul><li>Перед жеребьёвкой отметьте, какие группы начинают. Регистрация в остальных останется открытой.</li><li>Следующий тур составляется в той группе, вкладка которой открыта.</li><li>Число туров швейцарки можно задать каждой группе в её карточке.</li><li>Если отменить жеребьёвку одной группы, другие не изменятся.</li><li>Завершить турнир можно, когда доиграли все.</li></ul>
+<figure class="dialog"><a href="img/separate-roster.png"><img src="img/separate-roster.png" width="757" height="641" alt="Галочки сверху решают, какие группы начинают сейчас" loading="lazy"></a><figcaption>Галочки сверху решают, какие группы начинают сейчас</figcaption></figure>
+<div class="steps"><a class="prev" href="teams.html"><span>Назад</span>Команды и составы</a><a class="next" href="round-robin.html"><span>Дальше</span>Круговой турнир</a></div>
+<footer>Руководство для версии 1.1.0. Имена на снимках выдуманы.</footer>
+</main>
+</div>
+<script src="search.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

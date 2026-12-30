@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Команды и составы — Chess Draw Manager</title>
+<meta name="description" content="Лично-командный и командный турнир: чем отличаются команды и как их заполнить.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header>
+<button id="menu" aria-expanded="false" aria-controls="nav">Разделы</button>
+<a class="brand" href="./">Chess Draw Manager</a>
+<div class="search"><input id="q" type="search" placeholder="Поиск по руководству" aria-label="Поиск по руководству" autocomplete="off"><div id="found" hidden></div></div>
+<a class="out" href="guide.pdf">PDF</a>
+<a class="out" href="https://github.com/AleksanderNekr/ChessDrawManager-Releases/releases/latest">Скачать программу</a>
+</header>
+<div class="frame">
+<nav id="nav" aria-label="Разделы"><h2>Начало</h2><ul><li><a href="./">Главная</a></li><li><a href="install.html">Установка и первый запуск</a></li><li><a href="create.html">Создать турнир</a></li></ul><h2>Обычный турнир</h2><ul><li><a href="entrants.html">Внести участников</a></li><li><a href="teams.html" aria-current=page>Команды и составы</a></li><li><a href="groups.html">Группы и зачёты</a></li><li><a href="round-robin.html">Круговой турнир</a></li><li><a href="swiss.html">Швейцарская система</a></li><li><a href="results.html">Результаты тура</a></li><li><a href="team-match.html">Командный матч</a></li><li><a href="standings.html">Положение и показатели</a></li><li><a href="print.html">Печать и отчёты</a></li><li><a href="finish.html">Завершить турнир</a></li></ul><h2>Кого-то нет</h2><ul><li><a href="absence.html">Кого нет: что нажать</a></li><li><a href="absent-before.html">Не пришёл до жеребьёвки</a></li><li><a href="no-show.html">Не явился на партию</a></li><li><a href="late-swiss.html">Опоздал: швейцарская система</a></li><li><a href="late-round-robin.html">Опоздал: круговая система</a></li><li><a href="skip-round.html">Пропускает тур</a></li><li><a href="withdraw.html">Выбыл из турнира</a></li><li><a href="return.html">Вернуть в турнир</a></li><li><a href="delete.html">Удалить участника</a></li><li><a href="team-absence.html">Отсутствия в командном турнире</a></li></ul><h2>Ошибки и правки</h2><ul><li><a href="past-result.html">Ошибка в прошлом туре</a></li><li><a href="cancel-round.html">Отменить жеребьёвку или тур</a></li><li><a href="edit-pairs.html">Поменять соперников или цвета</a></li><li><a href="history.html">История и откат</a></li><li><a href="questions.html">Жёлтая полоса и «Вопросы»</a></li><li><a href="backup.html">Компьютер сломался или файл пропал</a></li></ul><h2>Особые случаи</h2><ul><li><a href="bye.html">Bye: участник без соперника</a></li><li><a href="playoffs.html">Поровну на призовом месте</a></li><li><a href="few-players.html">Мало участников</a></li><li><a href="subgroups.html">Большие группы с подгруппами</a></li></ul></nav>
+<main id="content">
+<h1>Команды и составы</h1>
+<p class="lead">Лично-командный и командный турнир: чем отличаются команды и как их заполнить.</p>
+<h2 id="лично-командный-турнир">Лично-командный турнир</h2>
+<p>Каждый играет за себя, а очки участников складываются в очки команды.</p>
+<ol><li>В разделе «Команды» нажмите «Новая <span class="keep">команда…» <b class="n" aria-label="номер 1 на снимке">1</b>.</span></li><li>Выберите команду слева и добавьте игроков кнопкой «Добавить <span class="keep">игроков…» <b class="n" aria-label="номер 2 на снимке">2</b>.</span> Она активна, пока есть участники без команды. Ещё быстрее выбрать команду прямо в столбце «Команда» на экране «Участники».</li></ol>
+<figure class="window"><a href="img/teams-personal.png"><img src="img/teams-personal.png" width="997" height="621" alt="Команды лично-командного турнира" loading="lazy"></a><figcaption>Команды лично-командного турнира</figcaption></figure>
+<p>В зачёт команды идут очки всех её участников. Следите, чтобы команды были одинакового размера: у большой команды сумма получится больше.</p>
+<h2 id="командный-турнир">Командный турнир</h2>
+<p>Команды играют матчи: первая доска против первой, вторая против второй. Поэтому порядок игроков в составе важен.</p>
+<ul><li>Число досок в матче задаётся в мастере или в разделе «Турнир».</li><li>Игроки выше черты играют, те, кто ниже, запасные.</li><li>Порядок меняют кнопки «Выше» и <span class="keep">«Ниже» <b class="n" aria-label="номер 2 на снимке">2</b>.</span></li></ul>
+<figure class="window"><a href="img/teams-list.png"><img src="img/teams-list.png" width="997" height="621" alt="Состав команды: три доски и запасной" loading="lazy"></a><figcaption>Состав команды: три доски и запасной</figcaption></figure>
+<h2 id="что-решить-до-жеребьёвки">Что решить до жеребьёвки</h2>
+<ul><li><strong>Места команд</strong>: по очкам за матчи (2 за победу, 1 за ничью, 0 за поражение) или по сумме очков игроков. Второй показатель тогда помогает при равенстве.</li><li><strong>Цвет на досках</strong>: чередуется по доскам или одинаковый у всей команды. После жеребьёвки матчей его уже не поменять.</li><li><strong>Неполный состав.</strong> Если у команды игроков меньше, чем досок, на пустой доске соперник получает «+». Сколько таких команд, написано над списком: «без полного состава».</li></ul>
+<p>Как идёт сам матч, читайте на странице <a href="team-match.html">«Командный матч»</a>.</p>
+<div class="steps"><a class="prev" href="entrants.html"><span>Назад</span>Внести участников</a><a class="next" href="groups.html"><span>Дальше</span>Группы и зачёты</a></div>
+<footer>Руководство для версии 1.1.0. Имена на снимках выдуманы.</footer>
+</main>
+</div>
+<script src="search.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

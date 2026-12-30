@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Создать турнир — Chess Draw Manager</title>
+<meta name="description" content="Мастер из нескольких шагов: вид, система, число туров, показатели.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header>
+<button id="menu" aria-expanded="false" aria-controls="nav">Разделы</button>
+<a class="brand" href="./">Chess Draw Manager</a>
+<div class="search"><input id="q" type="search" placeholder="Поиск по руководству" aria-label="Поиск по руководству" autocomplete="off"><div id="found" hidden></div></div>
+<a class="out" href="guide.pdf">PDF</a>
+<a class="out" href="https://github.com/AleksanderNekr/ChessDrawManager-Releases/releases/latest">Скачать программу</a>
+</header>
+<div class="frame">
+<nav id="nav" aria-label="Разделы"><h2>Начало</h2><ul><li><a href="./">Главная</a></li><li><a href="install.html">Установка и первый запуск</a></li><li><a href="create.html" aria-current=page>Создать турнир</a></li></ul><h2>Обычный турнир</h2><ul><li><a href="entrants.html">Внести участников</a></li><li><a href="teams.html">Команды и составы</a></li><li><a href="groups.html">Группы и зачёты</a></li><li><a href="round-robin.html">Круговой турнир</a></li><li><a href="swiss.html">Швейцарская система</a></li><li><a href="results.html">Результаты тура</a></li><li><a href="team-match.html">Командный матч</a></li><li><a href="standings.html">Положение и показатели</a></li><li><a href="print.html">Печать и отчёты</a></li><li><a href="finish.html">Завершить турнир</a></li></ul><h2>Кого-то нет</h2><ul><li><a href="absence.html">Кого нет: что нажать</a></li><li><a href="absent-before.html">Не пришёл до жеребьёвки</a></li><li><a href="no-show.html">Не явился на партию</a></li><li><a href="late-swiss.html">Опоздал: швейцарская система</a></li><li><a href="late-round-robin.html">Опоздал: круговая система</a></li><li><a href="skip-round.html">Пропускает тур</a></li><li><a href="withdraw.html">Выбыл из турнира</a></li><li><a href="return.html">Вернуть в турнир</a></li><li><a href="delete.html">Удалить участника</a></li><li><a href="team-absence.html">Отсутствия в командном турнире</a></li></ul><h2>Ошибки и правки</h2><ul><li><a href="past-result.html">Ошибка в прошлом туре</a></li><li><a href="cancel-round.html">Отменить жеребьёвку или тур</a></li><li><a href="edit-pairs.html">Поменять соперников или цвета</a></li><li><a href="history.html">История и откат</a></li><li><a href="questions.html">Жёлтая полоса и «Вопросы»</a></li><li><a href="backup.html">Компьютер сломался или файл пропал</a></li></ul><h2>Особые случаи</h2><ul><li><a href="bye.html">Bye: участник без соперника</a></li><li><a href="playoffs.html">Поровну на призовом месте</a></li><li><a href="few-players.html">Мало участников</a></li><li><a href="subgroups.html">Большие группы с подгруппами</a></li></ul></nav>
+<main id="content">
+<h1>Создать турнир</h1>
+<p class="lead">Мастер из нескольких шагов: вид, система, число туров, показатели.</p>
+<p>Нажмите «Создать турнир…» на вкладке «Турниры». Мастер спросит всё нужное, а почти всё из этого потом можно изменить.</p>
+<h2 id="шаг-1-вид-и-система">Шаг 1. Вид и система</h2>
+<p>Впишите название. Город и главный судья подставятся из прошлого турнира, начало сначала стоит на завтра.</p>
+<p>Подзаголовок нужен, когда под одним названием идёт несколько турниров, например «Мальчики» и «Девочки». Он печатается под названием и попадает в имя файла.</p>
+<figure class="dialog"><a href="img/wizard-1.png"><img src="img/wizard-1.png" width="757" height="561" alt="Система и вид турнира. Сначала выбраны швейцарская и лично-командный" loading="lazy"></a><figcaption><span class="keep">Система <b class="n" aria-label="номер 1 на снимке">1</b></span> и вид <span class="keep">турнира <b class="n" aria-label="номер 2 на снимке">2</b>.</span> Сначала выбраны швейцарская и лично-командный</figcaption></figure>
+<p>Какой вид выбрать:</p>
+<div class="table"><table><thead><tr><th>Вид</th><th>Кто играет</th><th>Кто получает места</th></tr></thead><tbody><tr><td>Личный</td><td>каждый за себя</td><td>участники</td></tr><tr><td>Лично-командный</td><td>каждый за себя, но за командой закреплены её участники</td><td>участники и команды по сумме очков</td></tr><tr><td>Командный</td><td>команда с командой, доска против доски</td><td>команды, а у игроков личный зачёт</td></tr></tbody></table></div>
+<p>Какую систему выбрать:</p>
+<div class="table"><table><thead><tr><th>Система</th><th>Когда подходит</th><th>Как идут туры</th></tr></thead><tbody><tr><td>Круговая</td><td>участников немного, примерно до 10–12, и времени хватает на игру каждого с каждым</td><td>все туры известны сразу после жребия</td></tr><tr><td>Швейцарская</td><td>участников больше, чем можно сыграть туров</td><td>пары каждого тура составляются по итогам прошлых</td></tr></tbody></table></div>
+<h2 id="шаг-2-параметры">Шаг 2. Параметры</h2>
+<p>В швейцарской системе здесь задаётся число туров, в круговой число кругов. Для 9–16 участников обычно хватает 5 туров, для 17–32 нужно 5–7. Число туров швейцарки можно менять и во время турнира, число кругов только до жеребьёвки.</p>
+<figure class="dialog"><a href="img/wizard-2.png"><img src="img/wizard-2.png" width="757" height="561" alt="Число туров и очки за партию" loading="lazy"></a><figcaption>Число туров и очки за партию</figcaption></figure>
+<p>Очки «Свободен от игры» получает тот, кому не хватило соперника. В швейцарской системе это 1, как за победу. В круговой 0, потому что там все отдыхают по одному разу.</p>
+<h2 id="шаг-3-тай-брейки">Шаг 3. Тай-брейки</h2>
+<p>Это показатели, которые решают, кто выше при равных очках. Программа сразу ставит обычный набор: для швейцарки Бухгольц и Бергер, для круговой Бергер и личная встреча. Порядок в списке важен: второй показатель смотрят, только если равен первый.</p>
+<figure class="dialog"><a href="img/wizard-3.png"><img src="img/wizard-3.png" width="757" height="561" alt="Показатели по порядку" loading="lazy"></a><figcaption>Показатели по порядку</figcaption></figure>
+<h2 id="шаги-4-и-5-группы-и-команды">Шаги 4 и 5. Группы и команды</h2>
+<p>Если группы и команды уже известны, добавьте их здесь. Шаг можно пропустить и заняться ими позже: <a href="groups.html">группы</a>, <a href="teams.html">команды</a>. В личном турнире шага с командами нет.</p>
+<h2 id="итог">Итог</h2>
+<p>Проверьте список и нажмите «Создать турнир». Файл появится в папке турниров сам, спрашивать имя программа не будет.</p>
+<figure class="dialog"><a href="img/wizard-6.png"><img src="img/wizard-6.png" width="757" height="561" alt="Всё, что выбрано" loading="lazy"></a><figcaption>Всё, что выбрано</figcaption></figure>
+<div class="note"><p><strong>Сохранять ничего не нужно.</strong> Каждое действие сразу записывается в файл турнира. Если отключится свет, вы продолжите с того же места.</p></div>
+<h2 id="сделать-такой-же-как-в-прошлый-раз">Сделать такой же, как в прошлый раз</h2>
+<p>Если турнир проводится регулярно, щёлкните по <span class="keep">прошлому <b class="n" aria-label="номер 1 на снимке">1</b></span> правой кнопкой и выберите «Копия как <span class="keep">шаблон» <b class="n" aria-label="номер 2 на снимке">2</b>.</span> Регламент перейдёт в новый турнир, а результаты нет.</p>
+<figure class="window"><a href="img/start-menu.png"><img src="img/start-menu.png" width="997" height="621" alt="Меню турнира в списке" loading="lazy"></a><figcaption>Меню турнира в списке</figcaption></figure>
+<div class="steps"><a class="prev" href="install.html"><span>Назад</span>Установка и первый запуск</a><a class="next" href="entrants.html"><span>Дальше</span>Внести участников</a></div>
+<footer>Руководство для версии 1.1.0. Имена на снимках выдуманы.</footer>
+</main>
+</div>
+<script src="search.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

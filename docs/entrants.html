@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Внести участников — Chess Draw Manager</title>
+<meta name="description" content="По одному, карточкой или списком из Excel.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header>
+<button id="menu" aria-expanded="false" aria-controls="nav">Разделы</button>
+<a class="brand" href="./">Chess Draw Manager</a>
+<div class="search"><input id="q" type="search" placeholder="Поиск по руководству" aria-label="Поиск по руководству" autocomplete="off"><div id="found" hidden></div></div>
+<a class="out" href="guide.pdf">PDF</a>
+<a class="out" href="https://github.com/AleksanderNekr/ChessDrawManager-Releases/releases/latest">Скачать программу</a>
+</header>
+<div class="frame">
+<nav id="nav" aria-label="Разделы"><h2>Начало</h2><ul><li><a href="./">Главная</a></li><li><a href="install.html">Установка и первый запуск</a></li><li><a href="create.html">Создать турнир</a></li></ul><h2>Обычный турнир</h2><ul><li><a href="entrants.html" aria-current=page>Внести участников</a></li><li><a href="teams.html">Команды и составы</a></li><li><a href="groups.html">Группы и зачёты</a></li><li><a href="round-robin.html">Круговой турнир</a></li><li><a href="swiss.html">Швейцарская система</a></li><li><a href="results.html">Результаты тура</a></li><li><a href="team-match.html">Командный матч</a></li><li><a href="standings.html">Положение и показатели</a></li><li><a href="print.html">Печать и отчёты</a></li><li><a href="finish.html">Завершить турнир</a></li></ul><h2>Кого-то нет</h2><ul><li><a href="absence.html">Кого нет: что нажать</a></li><li><a href="absent-before.html">Не пришёл до жеребьёвки</a></li><li><a href="no-show.html">Не явился на партию</a></li><li><a href="late-swiss.html">Опоздал: швейцарская система</a></li><li><a href="late-round-robin.html">Опоздал: круговая система</a></li><li><a href="skip-round.html">Пропускает тур</a></li><li><a href="withdraw.html">Выбыл из турнира</a></li><li><a href="return.html">Вернуть в турнир</a></li><li><a href="delete.html">Удалить участника</a></li><li><a href="team-absence.html">Отсутствия в командном турнире</a></li></ul><h2>Ошибки и правки</h2><ul><li><a href="past-result.html">Ошибка в прошлом туре</a></li><li><a href="cancel-round.html">Отменить жеребьёвку или тур</a></li><li><a href="edit-pairs.html">Поменять соперников или цвета</a></li><li><a href="history.html">История и откат</a></li><li><a href="questions.html">Жёлтая полоса и «Вопросы»</a></li><li><a href="backup.html">Компьютер сломался или файл пропал</a></li></ul><h2>Особые случаи</h2><ul><li><a href="bye.html">Bye: участник без соперника</a></li><li><a href="playoffs.html">Поровну на призовом месте</a></li><li><a href="few-players.html">Мало участников</a></li><li><a href="subgroups.html">Большие группы с подгруппами</a></li></ul></nav>
+<main id="content">
+<h1>Внести участников</h1>
+<p class="lead">По одному, карточкой или списком из Excel.</p>
+<p>Все способы находятся в разделе «Участники». Выбирайте тот, который быстрее, их можно смешивать.</p>
+<figure class="window"><a href="img/entrants-buttons.png"><img src="img/entrants-buttons.png" width="997" height="621" alt="Четыре способа добавить участника" loading="lazy"></a><figcaption>Четыре способа добавить участника</figcaption></figure>
+<h2 id="быстро-прямо-в-таблице">Быстро, прямо в таблице</h2>
+<p>Начните печатать фамилию в последней, пустой строке <span class="keep">таблицы <b class="n" aria-label="номер 1 на снимке">1</b>.</span> <kbd>Enter</kbd> записывает участника, <kbd>Tab</kbd> переводит к следующему полю. Если человек уже играл в ваших турнирах, программа подскажет год рождения и разряд.</p>
+<p>Обязательно только имя. Год рождения и разряд нужны для порядка в стартовом списке и для групп.</p>
+<h2 id="карточкой-когда-регистрируете-в-зале">Карточкой, когда регистрируете в зале</h2>
+<p>Нажмите <span class="keep">«Добавить» <b class="n" aria-label="номер 2 на снимке">2</b>.</span> Кнопка «Добавить и ввести ещё» запишет участника и сразу откроет пустую карточку для следующего.</p>
+<figure class="dialog"><a href="img/entrant-card.png"><img src="img/entrant-card.png" width="459" height="324" alt="Карточка участника" loading="lazy"></a><figcaption>Карточка участника</figcaption></figure>
+<h2 id="списком-из-excel">Списком из Excel</h2>
+<p>Удобно, если заявки уже собраны в таблице.</p>
+<ol><li>Нажмите «Из Excel или <span class="keep">CSV…» <b class="n" aria-label="номер 3 на снимке">3</b></span> и выберите файл.</li><li>Проверьте, что столбцы файла попали в нужные <span class="keep">поля <b class="n" aria-label="номер 1 на снимке">1</b>.</span> Обычно программа угадывает по заголовкам.</li><li>Посмотрите, кто <span class="keep">добавится <b class="n" aria-label="номер 2 на снимке">2</b>.</span> Повторы не отмечены, а причина написана в столбце <span class="keep">«Замечание» <b class="n" aria-label="номер 3 на снимке">3</b>.</span></li><li>Нажмите <span class="keep">«Добавить» <b class="n" aria-label="номер 4 на снимке">4</b>.</span></li></ol>
+<figure class="dialog"><a href="img/import-window.png"><img src="img/import-window.png" width="937" height="701" alt="Загрузка заявки из файла" loading="lazy"></a><figcaption>Загрузка заявки из файла</figcaption></figure>
+<p>Если загрузили не то, весь список отменяется в <a href="history.html">«Истории»</a> одним действием.</p>
+<h2 id="из-прошлых-турниров">Из прошлых турниров</h2>
+<p>В поле «Найти в базе шахматистов из прошлых <span class="keep">турниров» <b class="n" aria-label="номер 4 на снимке">4</b></span> на панели участников начните вводить фамилию и выберите человека: он добавится вместе с годом рождения и разрядом.</p>
+<h2 id="порядок-номеров">Порядок номеров</h2>
+<p>Номера в списке сначала идут в порядке регистрации. Кнопка «Упорядочить <span class="keep">номера» <b class="n" aria-label="номер 1 на снимке">1</b></span> поставит сильных выше: по разряду, затем по алфавиту. Делать это заранее не обязательно, порядок всё равно спросит жеребьёвка.</p>
+<figure class="window"><a href="img/entrants-ordered.png"><img src="img/entrants-ordered.png" width="997" height="621" alt="Список после упорядочивания" loading="lazy"></a><figcaption>Список после упорядочивания</figcaption></figure>
+<h2 id="ошибка-в-фамилии-или-разряде">Ошибка в фамилии или разряде</h2>
+<p>Исправьте прямо в таблице или откройте карточку двойным щелчком по номеру. Имя, год и разряд можно править в любой момент, даже когда турнир идёт: пары от этого не изменятся.</p>
+<div class="note"><p><strong>После жеребьёвки</strong> обычное добавление закрывается. Новых участников принимает кнопка «Опоздавший…», порядок описан на страницах про опоздавших <a href="late-swiss.html">в швейцарке</a> и <a href="late-round-robin.html">в круговой</a>.</p></div>
+<div class="steps"><a class="prev" href="create.html"><span>Назад</span>Создать турнир</a><a class="next" href="teams.html"><span>Дальше</span>Команды и составы</a></div>
+<footer>Руководство для версии 1.1.0. Имена на снимках выдуманы.</footer>
+</main>
+</div>
+<script src="search.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

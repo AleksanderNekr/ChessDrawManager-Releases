@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Отсутствия в командном турнире — Chess Draw Manager</title>
+<meta name="description" content="Не пришёл игрок, опоздала команда, команда ушла.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header>
+<button id="menu" aria-expanded="false" aria-controls="nav">Разделы</button>
+<a class="brand" href="./">Chess Draw Manager</a>
+<div class="search"><input id="q" type="search" placeholder="Поиск по руководству" aria-label="Поиск по руководству" autocomplete="off"><div id="found" hidden></div></div>
+<a class="out" href="guide.pdf">PDF</a>
+<a class="out" href="https://github.com/AleksanderNekr/ChessDrawManager-Releases/releases/latest">Скачать программу</a>
+</header>
+<div class="frame">
+<nav id="nav" aria-label="Разделы"><h2>Начало</h2><ul><li><a href="./">Главная</a></li><li><a href="install.html">Установка и первый запуск</a></li><li><a href="create.html">Создать турнир</a></li></ul><h2>Обычный турнир</h2><ul><li><a href="entrants.html">Внести участников</a></li><li><a href="teams.html">Команды и составы</a></li><li><a href="groups.html">Группы и зачёты</a></li><li><a href="round-robin.html">Круговой турнир</a></li><li><a href="swiss.html">Швейцарская система</a></li><li><a href="results.html">Результаты тура</a></li><li><a href="team-match.html">Командный матч</a></li><li><a href="standings.html">Положение и показатели</a></li><li><a href="print.html">Печать и отчёты</a></li><li><a href="finish.html">Завершить турнир</a></li></ul><h2>Кого-то нет</h2><ul><li><a href="absence.html">Кого нет: что нажать</a></li><li><a href="absent-before.html">Не пришёл до жеребьёвки</a></li><li><a href="no-show.html">Не явился на партию</a></li><li><a href="late-swiss.html">Опоздал: швейцарская система</a></li><li><a href="late-round-robin.html">Опоздал: круговая система</a></li><li><a href="skip-round.html">Пропускает тур</a></li><li><a href="withdraw.html">Выбыл из турнира</a></li><li><a href="return.html">Вернуть в турнир</a></li><li><a href="delete.html">Удалить участника</a></li><li><a href="team-absence.html" aria-current=page>Отсутствия в командном турнире</a></li></ul><h2>Ошибки и правки</h2><ul><li><a href="past-result.html">Ошибка в прошлом туре</a></li><li><a href="cancel-round.html">Отменить жеребьёвку или тур</a></li><li><a href="edit-pairs.html">Поменять соперников или цвета</a></li><li><a href="history.html">История и откат</a></li><li><a href="questions.html">Жёлтая полоса и «Вопросы»</a></li><li><a href="backup.html">Компьютер сломался или файл пропал</a></li></ul><h2>Особые случаи</h2><ul><li><a href="bye.html">Bye: участник без соперника</a></li><li><a href="playoffs.html">Поровну на призовом месте</a></li><li><a href="few-players.html">Мало участников</a></li><li><a href="subgroups.html">Большие группы с подгруппами</a></li></ul></nav>
+<main id="content">
+<h1>Отсутствия в командном турнире</h1>
+<p class="lead">Не пришёл игрок, опоздала команда, команда ушла.</p>
+<h2 id="нет-одного-игрока-запасной-есть">Нет одного игрока, запасной есть</h2>
+<p>Замените его на этот тур кнопкой «Составы…» в заголовке матча. Подробно это описано на странице <a href="team-match.html">«Командный матч»</a>.</p>
+<h2 id="нет-одного-игрока-запасного-нет">Нет одного игрока, запасного нет</h2>
+<p>Отметьте неявку на его доске: выберите доску и нажмите <kbd>−</kbd>, если нет игрока слева, или <kbd>+</kbd>, если нет игрока справа. Соперник получит очко, и оно войдёт в счёт матча.</p>
+<h2 id="игрок-ушёл-совсем">Игрок ушёл совсем</h2>
+<p>В разделе «Участники» щёлкните по нему правой кнопкой и выберите «Выбыл…».</p>
+<figure class="dialog"><a href="img/team-player-withdraw.png"><img src="img/team-player-withdraw.png" width="519" height="208" alt="Выбывание игрока команды" loading="lazy"></a><figcaption>Выбывание игрока команды</figcaption></figure>
+<ul><li>Его сыгранные партии остаются в зачёте команды.</li><li>В следующих турах игроки под ним поднимаются на доску выше, а запасной входит в состав.</li><li>В идущем туре несыгранную партию отметьте неявкой сами.</li></ul>
+<h2 id="команда-не-пришла-к-началу">Команда не пришла к началу</h2>
+<p>До жеребьёвки выберите её в разделе «Команды» и нажмите «Не явилась». Пары составятся без неё. Когда турнир уже идёт, вернуть её этой кнопкой нельзя, добавьте её как опоздавшую.</p>
+<h2 id="команда-опоздала">Команда опоздала</h2>
+<ol><li>В разделе «Команды» нажмите «Опоздавшая команда…».</li><li>Впишите <span class="keep">название <b class="n" aria-label="номер 1 на снимке">1</b></span> и игроков по доскам, каждого с новой <span class="keep">строки <b class="n" aria-label="номер 2 на снимке">2</b>.</span></li><li>Если у кого-то bye, можно сразу дать <span class="keep">пару <b class="n" aria-label="номер 3 на снимке">3</b>.</span> Иначе команда играет со следующего тура.</li><li>Нажмите <span class="keep">«Добавить» <b class="n" aria-label="номер 4 на снимке">4</b>.</span></li></ol>
+<figure class="dialog"><a href="img/team-late-window.png"><img src="img/team-late-window.png" width="479" height="610" alt="Опоздавшая команда сыграет с той, у которой bye" loading="lazy"></a><figcaption>Опоздавшая команда сыграет с той, у которой bye</figcaption></figure>
+<p>В круговой опоздавшая команда занимает свободный номер, как и <a href="late-round-robin.html">участник</a>.</p>
+<h2 id="команда-ушла">Команда ушла</h2>
+<ol><li>В разделе «Команды» выберите <span class="keep">её <b class="n" aria-label="номер 1 на снимке">1</b></span> и нажмите «Команда <span class="keep">выбыла…» <b class="n" aria-label="номер 2 на снимке">2</b>.</span></li></ol>
+<figure class="window"><a href="img/team-withdraw-button.png"><img src="img/team-withdraw-button.png" width="997" height="621" alt="Выбывание команды" loading="lazy"></a><figcaption>Выбывание команды</figcaption></figure>
+<ol start="2"><li>Прочитайте последствия и <span class="keep">подтвердите <b class="n" aria-label="номер 1 на снимке">1</b>.</span></li></ol>
+<figure class="dialog"><a href="img/team-withdraw-window.png"><img src="img/team-withdraw-window.png" width="559" height="306" alt="Тур 2 составлен, но не начат" loading="lazy"></a><figcaption>Тур 2 составлен, но не начат</figcaption></figure>
+<p>Если тур ещё не начался, программа посоветует отменить его и составить заново, чтобы соперник сыграл. Иначе соперник получит победу без игры, а на досках выбывшей команды будет написано «нет соперника».</p>
+<figure class="window"><a href="img/team-withdrawn-round.png"><img src="img/team-withdrawn-round.png" width="997" height="621" alt="Матч с выбывшей командой" loading="lazy"></a><figcaption>Матч с выбывшей командой</figcaption></figure>
+<h2 id="команда-вернулась">Команда вернулась</h2>
+<p>Выберите её в разделе «Команды» и нажмите «Вернуть в <span class="keep">турнир» <b class="n" aria-label="номер 2 на снимке">2</b>.</span> Матчи, которые она пропустила, останутся проигранными без игры. Если она на самом деле играла, верните игроков кнопкой «Составы…» и внесите результаты.</p>
+<figure class="window"><a href="img/team-withdrawn.png"><img src="img/team-withdrawn.png" width="997" height="621" alt="Выбывшая команда в списке" loading="lazy"></a><figcaption>Выбывшая команда в списке</figcaption></figure>
+<div class="steps"><a class="prev" href="delete.html"><span>Назад</span>Удалить участника</a><a class="next" href="past-result.html"><span>Дальше</span>Ошибка в прошлом туре</a></div>
+<footer>Руководство для версии 1.1.0. Имена на снимках выдуманы.</footer>
+</main>
+</div>
+<script src="search.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

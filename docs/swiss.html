@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Швейцарская система — Chess Draw Manager</title>
+<meta name="description" content="Пары каждого тура программа составляет по правилам FIDE, когда внесены результаты прошлого.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header>
+<button id="menu" aria-expanded="false" aria-controls="nav">Разделы</button>
+<a class="brand" href="./">Chess Draw Manager</a>
+<div class="search"><input id="q" type="search" placeholder="Поиск по руководству" aria-label="Поиск по руководству" autocomplete="off"><div id="found" hidden></div></div>
+<a class="out" href="guide.pdf">PDF</a>
+<a class="out" href="https://github.com/AleksanderNekr/ChessDrawManager-Releases/releases/latest">Скачать программу</a>
+</header>
+<div class="frame">
+<nav id="nav" aria-label="Разделы"><h2>Начало</h2><ul><li><a href="./">Главная</a></li><li><a href="install.html">Установка и первый запуск</a></li><li><a href="create.html">Создать турнир</a></li></ul><h2>Обычный турнир</h2><ul><li><a href="entrants.html">Внести участников</a></li><li><a href="teams.html">Команды и составы</a></li><li><a href="groups.html">Группы и зачёты</a></li><li><a href="round-robin.html">Круговой турнир</a></li><li><a href="swiss.html" aria-current=page>Швейцарская система</a></li><li><a href="results.html">Результаты тура</a></li><li><a href="team-match.html">Командный матч</a></li><li><a href="standings.html">Положение и показатели</a></li><li><a href="print.html">Печать и отчёты</a></li><li><a href="finish.html">Завершить турнир</a></li></ul><h2>Кого-то нет</h2><ul><li><a href="absence.html">Кого нет: что нажать</a></li><li><a href="absent-before.html">Не пришёл до жеребьёвки</a></li><li><a href="no-show.html">Не явился на партию</a></li><li><a href="late-swiss.html">Опоздал: швейцарская система</a></li><li><a href="late-round-robin.html">Опоздал: круговая система</a></li><li><a href="skip-round.html">Пропускает тур</a></li><li><a href="withdraw.html">Выбыл из турнира</a></li><li><a href="return.html">Вернуть в турнир</a></li><li><a href="delete.html">Удалить участника</a></li><li><a href="team-absence.html">Отсутствия в командном турнире</a></li></ul><h2>Ошибки и правки</h2><ul><li><a href="past-result.html">Ошибка в прошлом туре</a></li><li><a href="cancel-round.html">Отменить жеребьёвку или тур</a></li><li><a href="edit-pairs.html">Поменять соперников или цвета</a></li><li><a href="history.html">История и откат</a></li><li><a href="questions.html">Жёлтая полоса и «Вопросы»</a></li><li><a href="backup.html">Компьютер сломался или файл пропал</a></li></ul><h2>Особые случаи</h2><ul><li><a href="bye.html">Bye: участник без соперника</a></li><li><a href="playoffs.html">Поровну на призовом месте</a></li><li><a href="few-players.html">Мало участников</a></li><li><a href="subgroups.html">Большие группы с подгруппами</a></li></ul></nav>
+<main id="content">
+<h1>Швейцарская система</h1>
+<p class="lead">Пары каждого тура программа составляет по правилам FIDE, когда внесены результаты прошлого.</p>
+<h2 id="1-жеребьёвка-первого-тура">1. Жеребьёвка первого тура</h2>
+<ol><li>Откройте «Туры» и нажмите «Жеребьёвка тура <span class="keep">1» <b class="n" aria-label="номер 1 на снимке">1</b>.</span></li></ol>
+<figure class="window"><a href="img/swiss-rounds-empty.png"><img src="img/swiss-rounds-empty.png" width="997" height="621" alt="Туров ещё нет" loading="lazy"></a><figcaption>Туров ещё нет</figcaption></figure>
+<ol start="2"><li>Проверьте, кто играет. Снимите галочки с тех, кого нет в зале, и нажмите <span class="keep">«Дальше» <b class="n" aria-label="номер 1 на снимке">1</b>.</span></li></ol>
+<figure class="dialog"><a href="img/roster-1.png"><img src="img/roster-1.png" width="757" height="641" alt="Кто играет в туре 1" loading="lazy"></a><figcaption>Кто играет в туре 1</figcaption></figure>
+<ol start="3"><li>Проверьте стартовый список. Обычно оставляют «По <span class="keep">списку» <b class="n" aria-label="номер 1 на снимке">1</b>.</span> Цвет первого <span class="keep">номера <b class="n" aria-label="номер 2 на снимке">2</b></span> выпал жребием, но если в зале тянули свой жребий, поменяйте его.</li><li>Нажмите «Жеребьёвка тура <span class="keep">1» <b class="n" aria-label="номер 3 на снимке">3</b>.</span></li></ol>
+<figure class="dialog"><a href="img/lot-swiss.png"><img src="img/lot-swiss.png" width="637" height="621" alt="Стартовый список" loading="lazy"></a><figcaption>Стартовый список</figcaption></figure>
+<h2 id="2-напечатать-пары">2. Напечатать пары</h2>
+<p>Пары <span class="keep">готовы <b class="n" aria-label="номер 2 на снимке">2</b>.</span> Нажмите «Печать <span class="keep">пар» <b class="n" aria-label="номер 1 на снимке">1</b></span> и повесьте лист. С этой минуты тур считается начатым.</p>
+<figure class="window"><a href="img/round-1.png"><img src="img/round-1.png" width="997" height="621" alt="Пары тура 1" loading="lazy"></a><figcaption>Пары тура 1</figcaption></figure>
+<h2 id="3-внести-результаты">3. Внести результаты</h2>
+<p>Как это делать быстро, рассказано на странице <a href="results.html">«Результаты тура»</a>.</p>
+<h2 id="4-составить-следующий-тур">4. Составить следующий тур</h2>
+<p>Когда внесены все результаты, нажмите «Жеребьёвка тура <span class="keep">2» <b class="n" aria-label="номер 1 на снимке">1</b></span> или <kbd>F5</kbd>.</p>
+<figure class="window"><a href="img/round-1-done.png"><img src="img/round-1-done.png" width="997" height="621" alt="Все результаты внесены" loading="lazy"></a><figcaption>Все результаты внесены</figcaption></figure>
+<p>Перед каждым туром программа снова спросит, кто играет. Это лучший момент, чтобы отметить тех, кто ушёл или <a href="skip-round.html">пропускает тур</a>, и добавить <a href="late-swiss.html">опоздавшего</a>.</p>
+<figure class="dialog"><a href="img/roster-2.png"><img src="img/roster-2.png" width="757" height="641" alt="Проверка перед туром 2" loading="lazy"></a><figcaption>Проверка перед туром 2</figcaption></figure>
+<h2 id="почему-такая-пара">Почему такая пара?</h2>
+<p>Нажмите <span class="keep">«Почему?» <b class="n" aria-label="номер 1 на снимке">1</b></span> и выберите пару. Справа появится объяснение: из какой группы очков участники, почему именно этот соперник и откуда цвет. Это удобно показать тренеру или родителям.</p>
+<figure class="window"><a href="img/round-why.png"><img src="img/round-why.png" width="997" height="621" alt="Объяснение пары" loading="lazy"></a><figcaption>Объяснение пары</figcaption></figure>
+<p>Если пару всё-таки нужно изменить, читайте <a href="edit-pairs.html">«Поменять соперников или цвета»</a>.</p>
+<h2 id="сколько-назначить-туров">Сколько назначить туров</h2>
+<p>Число туров можно изменить и во время турнира в разделе «Турнир». Если участников почти столько же, сколько туров, соперников может не хватить. Программа предупредит и предложит <a href="few-players.html">круговую систему</a>.</p>
+<div class="steps"><a class="prev" href="round-robin.html"><span>Назад</span>Круговой турнир</a><a class="next" href="results.html"><span>Дальше</span>Результаты тура</a></div>
+<footer>Руководство для версии 1.1.0. Имена на снимках выдуманы.</footer>
+</main>
+</div>
+<script src="search.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
