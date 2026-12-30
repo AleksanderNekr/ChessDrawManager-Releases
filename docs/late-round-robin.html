@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Опоздал: круговая система — Chess Draw Manager</title>
+<meta name="description" content="Расписание составлено на всех, и приходит ещё один.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header>
+<button id="menu" aria-expanded="false" aria-controls="nav">Разделы</button>
+<a class="brand" href="./">Chess Draw Manager</a>
+<div class="search"><input id="q" type="search" placeholder="Поиск по руководству" aria-label="Поиск по руководству" autocomplete="off"><div id="found" hidden></div></div>
+<a class="out" href="guide.pdf">PDF</a>
+<a class="out" href="https://github.com/AleksanderNekr/ChessDrawManager-Releases/releases/latest">Скачать программу</a>
+</header>
+<div class="frame">
+<nav id="nav" aria-label="Разделы"><h2>Начало</h2><ul><li><a href="./">Главная</a></li><li><a href="install.html">Установка и первый запуск</a></li><li><a href="create.html">Создать турнир</a></li></ul><h2>Обычный турнир</h2><ul><li><a href="entrants.html">Внести участников</a></li><li><a href="teams.html">Команды и составы</a></li><li><a href="groups.html">Группы и зачёты</a></li><li><a href="round-robin.html">Круговой турнир</a></li><li><a href="swiss.html">Швейцарская система</a></li><li><a href="results.html">Результаты тура</a></li><li><a href="team-match.html">Командный матч</a></li><li><a href="standings.html">Положение и показатели</a></li><li><a href="print.html">Печать и отчёты</a></li><li><a href="finish.html">Завершить турнир</a></li></ul><h2>Кого-то нет</h2><ul><li><a href="absence.html">Кого нет: что нажать</a></li><li><a href="absent-before.html">Не пришёл до жеребьёвки</a></li><li><a href="no-show.html">Не явился на партию</a></li><li><a href="late-swiss.html">Опоздал: швейцарская система</a></li><li><a href="late-round-robin.html" aria-current=page>Опоздал: круговая система</a></li><li><a href="skip-round.html">Пропускает тур</a></li><li><a href="withdraw.html">Выбыл из турнира</a></li><li><a href="return.html">Вернуть в турнир</a></li><li><a href="delete.html">Удалить участника</a></li><li><a href="team-absence.html">Отсутствия в командном турнире</a></li></ul><h2>Ошибки и правки</h2><ul><li><a href="past-result.html">Ошибка в прошлом туре</a></li><li><a href="cancel-round.html">Отменить жеребьёвку или тур</a></li><li><a href="edit-pairs.html">Поменять соперников или цвета</a></li><li><a href="history.html">История и откат</a></li><li><a href="questions.html">Жёлтая полоса и «Вопросы»</a></li><li><a href="backup.html">Компьютер сломался или файл пропал</a></li></ul><h2>Особые случаи</h2><ul><li><a href="bye.html">Bye: участник без соперника</a></li><li><a href="playoffs.html">Поровну на призовом месте</a></li><li><a href="few-players.html">Мало участников</a></li><li><a href="subgroups.html">Большие группы с подгруппами</a></li></ul></nav>
+<main id="content">
+<h1>Опоздал: круговая система</h1>
+<p class="lead">Расписание составлено на всех, и приходит ещё один.</p>
+<div class="short"><p><strong>Коротко.</strong> Новичок может занять только свободный номер. Он есть, если участников нечётное число. Если номера нет, до начала тура 2 можно построить таблицу побольше.</p></div>
+<h2 id="участников-нечётное-число">Участников нечётное число</h2>
+<p>В каждом туре один отдыхал, потому что одно место пустовало. Его и займёт новичок.</p>
+<ol><li>В разделе «Участники» нажмите «Опоздавший…».</li><li>Впишите <span class="keep">имя <b class="n" aria-label="номер 1 на снимке">1</b></span> и проверьте <span class="keep">номер <b class="n" aria-label="номер 2 на снимке">2</b>.</span></li><li>Решите, что с пропущенными <span class="keep">партиями <b class="n" aria-label="номер 3 на снимке">3</b>:</span> «0 очков, соперникам «+»» или «Доиграть позже».</li><li>Нажмите «Поставить на № <span class="keep">8» <b class="n" aria-label="номер 4 на снимке">4</b>.</span></li></ol>
+<figure class="dialog"><a href="img/late-rr-window.png"><img src="img/late-rr-window.png" width="559" height="401" alt="Свободен номер 8" loading="lazy"></a><figcaption>Свободен номер 8</figcaption></figure>
+<p>Пары и цвета остальных не изменятся. Просто тот, кто должен был отдыхать, теперь играет с новичком.</p>
+<figure class="window"><a href="img/late-rr-cross.png"><img src="img/late-rr-cross.png" width="997" height="621" alt="Новичок в кросс-таблице, пропущенная партия отмечена «−»" loading="lazy"></a><figcaption><span class="keep">Новичок <b class="n" aria-label="номер 1 на снимке">1</b></span> в кросс-таблице, пропущенная партия отмечена «−»</figcaption></figure>
+<p>Если выбрали «Доиграть позже», пропущенные партии останутся пустыми. Следующие туры они не задержат, а результаты внесите в свои туры, когда партии сыграют.</p>
+<h2 id="участников-чётное-число">Участников чётное число</h2>
+<p><strong>Ещё не начат тур 2.</strong> Программа предложит новую таблицу на одного больше. Пары и результаты тура 1 сохранятся, остальные туры составятся заново. Туров станет больше: было 7, станет 9. Прикиньте, хватит ли времени.</p>
+<figure class="dialog"><a href="img/late-rr-larger.png"><img src="img/late-rr-larger.png" width="559" height="367" alt="Таблица на девять участников" loading="lazy"></a><figcaption>Таблица на девять участников</figcaption></figure>
+<p><strong>Тур 2 уже идёт.</strong> Свободного номера нет, и новичка поставить некуда.</p>
+<figure class="dialog"><a href="img/late-rr-none.png"><img src="img/late-rr-none.png" width="559" height="298" alt="Программа объясняет, почему добавить нельзя" loading="lazy"></a><figcaption>Программа объясняет, почему добавить нельзя</figcaption></figure>
+<p>Что можно сделать:</p>
+<ul><li>предложить сыграть вне конкурса;</li><li>если турнир только начался, <a href="cancel-round.html">отменить жеребьёвку</a> и провести её заново вместе с новичком. Все результаты при этом сотрутся.</li></ul>
+<h2 id="кто-то-выбыл-и-место-освободилось">Кто-то выбыл, и место освободилось</h2>
+<p>Если участник <a href="withdraw.html">выбыл</a> и его партии не идут в зачёт, новичок может занять его номер. Программа помечает этот вариант «не <span class="keep">FIDE» <b class="n" aria-label="номер 1 на снимке">1</b>:</span> правила FIDE такой замены не описывают, поэтому проверьте свой регламент.</p>
+<figure class="dialog"><a href="img/late-rr-withdrawn.png"><img src="img/late-rr-withdrawn.png" width="559" height="449" alt="Новичок займёт номер выбывшего" loading="lazy"></a><figcaption>Новичок займёт номер выбывшего</figcaption></figure>
+<p>Очки выбывшего к новичку не переходят. Он начинает с нуля, а выбывший остаётся внизу таблицы.</p>
+<figure class="window"><a href="img/late-rr-cross2.png"><img src="img/late-rr-cross2.png" width="997" height="621" alt="Новичок на третьем номере, выбывший внизу" loading="lazy"></a><figcaption>Новичок на третьем номере, выбывший внизу</figcaption></figure>
+<div class="steps"><a class="prev" href="late-swiss.html"><span>Назад</span>Опоздал: швейцарская система</a><a class="next" href="skip-round.html"><span>Дальше</span>Пропускает тур</a></div>
+<footer>Руководство для версии 1.1.0. Имена на снимках выдуманы.</footer>
+</main>
+</div>
+<script src="search.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Компьютер сломался или файл пропал — Chess Draw Manager</title>
+<meta name="description" content="Где лежат копии и как продолжить на другом компьютере.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header>
+<button id="menu" aria-expanded="false" aria-controls="nav">Разделы</button>
+<a class="brand" href="./">Chess Draw Manager</a>
+<div class="search"><input id="q" type="search" placeholder="Поиск по руководству" aria-label="Поиск по руководству" autocomplete="off"><div id="found" hidden></div></div>
+<a class="out" href="guide.pdf">PDF</a>
+<a class="out" href="https://github.com/AleksanderNekr/ChessDrawManager-Releases/releases/latest">Скачать программу</a>
+</header>
+<div class="frame">
+<nav id="nav" aria-label="Разделы"><h2>Начало</h2><ul><li><a href="./">Главная</a></li><li><a href="install.html">Установка и первый запуск</a></li><li><a href="create.html">Создать турнир</a></li></ul><h2>Обычный турнир</h2><ul><li><a href="entrants.html">Внести участников</a></li><li><a href="teams.html">Команды и составы</a></li><li><a href="groups.html">Группы и зачёты</a></li><li><a href="round-robin.html">Круговой турнир</a></li><li><a href="swiss.html">Швейцарская система</a></li><li><a href="results.html">Результаты тура</a></li><li><a href="team-match.html">Командный матч</a></li><li><a href="standings.html">Положение и показатели</a></li><li><a href="print.html">Печать и отчёты</a></li><li><a href="finish.html">Завершить турнир</a></li></ul><h2>Кого-то нет</h2><ul><li><a href="absence.html">Кого нет: что нажать</a></li><li><a href="absent-before.html">Не пришёл до жеребьёвки</a></li><li><a href="no-show.html">Не явился на партию</a></li><li><a href="late-swiss.html">Опоздал: швейцарская система</a></li><li><a href="late-round-robin.html">Опоздал: круговая система</a></li><li><a href="skip-round.html">Пропускает тур</a></li><li><a href="withdraw.html">Выбыл из турнира</a></li><li><a href="return.html">Вернуть в турнир</a></li><li><a href="delete.html">Удалить участника</a></li><li><a href="team-absence.html">Отсутствия в командном турнире</a></li></ul><h2>Ошибки и правки</h2><ul><li><a href="past-result.html">Ошибка в прошлом туре</a></li><li><a href="cancel-round.html">Отменить жеребьёвку или тур</a></li><li><a href="edit-pairs.html">Поменять соперников или цвета</a></li><li><a href="history.html">История и откат</a></li><li><a href="questions.html">Жёлтая полоса и «Вопросы»</a></li><li><a href="backup.html" aria-current=page>Компьютер сломался или файл пропал</a></li></ul><h2>Особые случаи</h2><ul><li><a href="bye.html">Bye: участник без соперника</a></li><li><a href="playoffs.html">Поровну на призовом месте</a></li><li><a href="few-players.html">Мало участников</a></li><li><a href="subgroups.html">Большие группы с подгруппами</a></li></ul></nav>
+<main id="content">
+<h1>Компьютер сломался или файл пропал</h1>
+<p class="lead">Где лежат копии и как продолжить на другом компьютере.</p>
+<div class="short"><p><strong>Коротко.</strong> Заранее укажите в настройках флешку. Тогда свежая копия турнира всегда будет на ней.</p></div>
+<h2 id="подготовиться-заранее">Подготовиться заранее</h2>
+<ol><li>Вставьте флешку и откройте «Настройки», раздел «Копии турниров».</li><li>В строке «Вторая папка для копий» нажмите «Выбрать…» и укажите папку на флешке.</li><li>Нажмите «Сохранить».</li></ol>
+<figure class="dialog"><a href="img/settings-3.png"><img src="img/settings-3.png" width="699" height="523" alt="Копии турниров" loading="lazy"></a><figcaption>Копии турниров</figcaption></figure>
+<p>Дальше всё происходит само: копия обновляется через несколько секунд после каждого действия. Время последней копии видно внизу окна. Если флешку вынули, внизу появится «Второй копии нет», а когда её вернут, программа допишет всё сама.</p>
+<h2 id="продолжить-на-другом-компьютере">Продолжить на другом компьютере</h2>
+<ol><li><a href="install.html">Установите программу</a>, если её там нет.</li><li>Вставьте флешку, нажмите «Открыть…» и выберите файл турнира.</li><li>Продолжайте турнир.</li></ol>
+<p>Когда вернётесь к первому компьютеру, откройте на нём этот же файл с флешки: в нём есть всё, что вы сделали.</p>
+<div class="note"><p>Не ведите один турнир на двух компьютерах одновременно. Файлы не объединяются.</p></div>
+<h2 id="файл-испорчен-или-удалён-а-флешки-не-было">Файл испорчен или удалён, а флешки не было</h2>
+<p>При каждом открытии программа сама сохраняет копию турнира и хранит три последние.</p>
+<ol><li>«Настройки», «Копии турниров», «Открыть папку с копиями».</li><li>Откройте нужную копию в программе через «Открыть…».</li><li>В меню «⋯» выберите «Сохранить копию…» и сохраните её в папку турниров.</li></ol>
+<p>В копии будет всё, что было на момент открытия турнира. Результаты, внесённые позже, придётся вписать снова, например с напечатанных листов.</p>
+<h2 id="просто-отнести-турнир-на-другой-компьютер">Просто отнести турнир на другой компьютер</h2>
+<p>Меню «⋯», «Сохранить копию…». Весь турнир вместе с историей лежит в одном файле <kbd>.cdm</kbd>, его можно переслать или записать на флешку.</p>
+<div class="steps"><a class="prev" href="questions.html"><span>Назад</span>Жёлтая полоса и «Вопросы»</a><a class="next" href="bye.html"><span>Дальше</span>Bye: участник без соперника</a></div>
+<footer>Руководство для версии 1.1.0. Имена на снимках выдуманы.</footer>
+</main>
+</div>
+<script src="search.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

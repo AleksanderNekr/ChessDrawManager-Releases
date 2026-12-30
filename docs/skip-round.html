@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Пропускает тур — Chess Draw Manager</title>
+<meta name="description" content="Участник предупредил, что на один тур не придёт, а потом вернётся.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header>
+<button id="menu" aria-expanded="false" aria-controls="nav">Разделы</button>
+<a class="brand" href="./">Chess Draw Manager</a>
+<div class="search"><input id="q" type="search" placeholder="Поиск по руководству" aria-label="Поиск по руководству" autocomplete="off"><div id="found" hidden></div></div>
+<a class="out" href="guide.pdf">PDF</a>
+<a class="out" href="https://github.com/AleksanderNekr/ChessDrawManager-Releases/releases/latest">Скачать программу</a>
+</header>
+<div class="frame">
+<nav id="nav" aria-label="Разделы"><h2>Начало</h2><ul><li><a href="./">Главная</a></li><li><a href="install.html">Установка и первый запуск</a></li><li><a href="create.html">Создать турнир</a></li></ul><h2>Обычный турнир</h2><ul><li><a href="entrants.html">Внести участников</a></li><li><a href="teams.html">Команды и составы</a></li><li><a href="groups.html">Группы и зачёты</a></li><li><a href="round-robin.html">Круговой турнир</a></li><li><a href="swiss.html">Швейцарская система</a></li><li><a href="results.html">Результаты тура</a></li><li><a href="team-match.html">Командный матч</a></li><li><a href="standings.html">Положение и показатели</a></li><li><a href="print.html">Печать и отчёты</a></li><li><a href="finish.html">Завершить турнир</a></li></ul><h2>Кого-то нет</h2><ul><li><a href="absence.html">Кого нет: что нажать</a></li><li><a href="absent-before.html">Не пришёл до жеребьёвки</a></li><li><a href="no-show.html">Не явился на партию</a></li><li><a href="late-swiss.html">Опоздал: швейцарская система</a></li><li><a href="late-round-robin.html">Опоздал: круговая система</a></li><li><a href="skip-round.html" aria-current=page>Пропускает тур</a></li><li><a href="withdraw.html">Выбыл из турнира</a></li><li><a href="return.html">Вернуть в турнир</a></li><li><a href="delete.html">Удалить участника</a></li><li><a href="team-absence.html">Отсутствия в командном турнире</a></li></ul><h2>Ошибки и правки</h2><ul><li><a href="past-result.html">Ошибка в прошлом туре</a></li><li><a href="cancel-round.html">Отменить жеребьёвку или тур</a></li><li><a href="edit-pairs.html">Поменять соперников или цвета</a></li><li><a href="history.html">История и откат</a></li><li><a href="questions.html">Жёлтая полоса и «Вопросы»</a></li><li><a href="backup.html">Компьютер сломался или файл пропал</a></li></ul><h2>Особые случаи</h2><ul><li><a href="bye.html">Bye: участник без соперника</a></li><li><a href="playoffs.html">Поровну на призовом месте</a></li><li><a href="few-players.html">Мало участников</a></li><li><a href="subgroups.html">Большие группы с подгруппами</a></li></ul></nav>
+<main id="content">
+<h1>Пропускает тур</h1>
+<p class="lead">Участник предупредил, что на один тур не придёт, а потом вернётся.</p>
+<div class="short"><p><strong>Коротко.</strong> В швейцарке снимите галочку перед жеребьёвкой. В круговой выберите «Пропускает тур…» и номер тура.</p></div>
+<h2 id="швейцарская-до-жеребьёвки-тура">Швейцарская: до жеребьёвки тура</h2>
+<p>Это лучший вариант: никто не останется без соперника зря.</p>
+<ol><li>Нажмите «Жеребьёвка тура 2».</li><li>В окне «Кто играет» снимите галочку с <span class="keep">участника <b class="n" aria-label="номер 1 на снимке">1</b>.</span></li><li>В столбце «За пропуск» выберите 0 или 0,5 очка.</li><li>Нажмите «Жеребьёвка тура <span class="keep">2» <b class="n" aria-label="номер 2 на снимке">2</b>.</span></li></ol>
+<figure class="dialog"><a href="img/miss-roster-half.png"><img src="img/miss-roster-half.png" width="757" height="641" alt="За пропуск назначено пол-очка" loading="lazy"></a><figcaption>За пропуск назначено пол-очка</figcaption></figure>
+<p>Если играющих стало нечётное число, кто-то получит bye. Пропускающий стоит в конце списка пар с пометкой «не играет».</p>
+<figure class="window"><a href="img/miss-round2.png"><img src="img/miss-round2.png" width="997" height="621" alt="Пятая доска свободна, шестая строка: пропуск" loading="lazy"></a><figcaption>Пятая доска свободна, шестая строка: пропуск</figcaption></figure>
+<h2 id="швейцарская-пары-уже-составлены">Швейцарская: пары уже составлены</h2>
+<ol><li>Щёлкните правой кнопкой по фамилии и выберите «Пропускает <span class="keep">тур…» <b class="n" aria-label="номер 2 на снимке">2</b>.</span></li></ol>
+<figure class="window"><a href="img/miss-menu.png"><img src="img/miss-menu.png" width="997" height="621" alt="Меню в разделе «Участники»" loading="lazy"></a><figcaption>Меню в разделе «Участники»</figcaption></figure>
+<ol start="2"><li>Выберите тур и очки за пропуск, нажмите «Сохранить».</li></ol>
+<figure class="dialog"><a href="img/miss-window-paired.png"><img src="img/miss-window-paired.png" width="479" height="301" alt="Соперник получит «+»" loading="lazy"></a><figcaption>Соперник получит «+»</figcaption></figure>
+<p>Участник получит «−» и назначенные очки, соперник <span class="keep">«+» <b class="n" aria-label="номер 1 на снимке">1</b>.</span> Если тур ещё не начался, честнее <a href="cancel-round.html">отменить его</a> и составить заново без участника, чтобы соперник сыграл.</p>
+<figure class="window"><a href="img/miss-paired-round.png"><img src="img/miss-paired-round.png" width="997" height="621" alt="Пара с пропускающим участником" loading="lazy"></a><figcaption>Пара с пропускающим участником</figcaption></figure>
+<h2 id="круговая-любой-будущий-тур">Круговая: любой будущий тур</h2>
+<p>В круговой соперники известны заранее, поэтому пропуск можно отметить хоть на несколько туров вперёд. В разделе «Участники» щёлкните по фамилии правой кнопкой, выберите «Пропускает тур…», <span class="keep">тур <b class="n" aria-label="номер 1 на снимке">1</b></span> и <span class="keep">очки <b class="n" aria-label="номер 2 на снимке">2</b>.</span></p>
+<figure class="dialog"><a href="img/miss-rr-window.png"><img src="img/miss-rr-window.png" width="479" height="341" alt="Пропуск тура 4 в круговом турнире" loading="lazy"></a><figcaption>Пропуск тура 4 в круговом турнире</figcaption></figure>
+<p>Если партию хотят перенести, а не пропустить, сыграйте её до конца тура: следующий тур ждёт всех результатов. Если так не получается, отметьте неявку, а когда партию доиграют, внесите настоящий результат поверх неё на экране того тура.</p>
+<h2 id="сколько-очков-давать">Сколько очков давать</h2>
+<p>Обычно 0. Половина очка или целое очко без игры возможны, только если они записаны в регламенте, и программа об этом напомнит. Решение останется в «Истории».</p>
+<h2 id="передумал-и-пришёл">Передумал и пришёл</h2>
+<ul><li>Пары ещё не составлены: оставьте галочку в окне «Кто играет».</li><li>Пары составлены с ним: правая кнопка, «Играет в туре», затем обычный результат.</li><li>Пары составлены без него: в этом туре соперника нет, очки можно изменить через «Пропускает тур…».</li></ul>
+<div class="steps"><a class="prev" href="late-round-robin.html"><span>Назад</span>Опоздал: круговая система</a><a class="next" href="withdraw.html"><span>Дальше</span>Выбыл из турнира</a></div>
+<footer>Руководство для версии 1.1.0. Имена на снимках выдуманы.</footer>
+</main>
+</div>
+<script src="search.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

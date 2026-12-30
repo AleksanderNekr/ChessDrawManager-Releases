@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Вернуть в турнир — Chess Draw Manager</title>
+<meta name="description" content="Выбывший вернулся, или его исключили по ошибке.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header>
+<button id="menu" aria-expanded="false" aria-controls="nav">Разделы</button>
+<a class="brand" href="./">Chess Draw Manager</a>
+<div class="search"><input id="q" type="search" placeholder="Поиск по руководству" aria-label="Поиск по руководству" autocomplete="off"><div id="found" hidden></div></div>
+<a class="out" href="guide.pdf">PDF</a>
+<a class="out" href="https://github.com/AleksanderNekr/ChessDrawManager-Releases/releases/latest">Скачать программу</a>
+</header>
+<div class="frame">
+<nav id="nav" aria-label="Разделы"><h2>Начало</h2><ul><li><a href="./">Главная</a></li><li><a href="install.html">Установка и первый запуск</a></li><li><a href="create.html">Создать турнир</a></li></ul><h2>Обычный турнир</h2><ul><li><a href="entrants.html">Внести участников</a></li><li><a href="teams.html">Команды и составы</a></li><li><a href="groups.html">Группы и зачёты</a></li><li><a href="round-robin.html">Круговой турнир</a></li><li><a href="swiss.html">Швейцарская система</a></li><li><a href="results.html">Результаты тура</a></li><li><a href="team-match.html">Командный матч</a></li><li><a href="standings.html">Положение и показатели</a></li><li><a href="print.html">Печать и отчёты</a></li><li><a href="finish.html">Завершить турнир</a></li></ul><h2>Кого-то нет</h2><ul><li><a href="absence.html">Кого нет: что нажать</a></li><li><a href="absent-before.html">Не пришёл до жеребьёвки</a></li><li><a href="no-show.html">Не явился на партию</a></li><li><a href="late-swiss.html">Опоздал: швейцарская система</a></li><li><a href="late-round-robin.html">Опоздал: круговая система</a></li><li><a href="skip-round.html">Пропускает тур</a></li><li><a href="withdraw.html">Выбыл из турнира</a></li><li><a href="return.html" aria-current=page>Вернуть в турнир</a></li><li><a href="delete.html">Удалить участника</a></li><li><a href="team-absence.html">Отсутствия в командном турнире</a></li></ul><h2>Ошибки и правки</h2><ul><li><a href="past-result.html">Ошибка в прошлом туре</a></li><li><a href="cancel-round.html">Отменить жеребьёвку или тур</a></li><li><a href="edit-pairs.html">Поменять соперников или цвета</a></li><li><a href="history.html">История и откат</a></li><li><a href="questions.html">Жёлтая полоса и «Вопросы»</a></li><li><a href="backup.html">Компьютер сломался или файл пропал</a></li></ul><h2>Особые случаи</h2><ul><li><a href="bye.html">Bye: участник без соперника</a></li><li><a href="playoffs.html">Поровну на призовом месте</a></li><li><a href="few-players.html">Мало участников</a></li><li><a href="subgroups.html">Большие группы с подгруппами</a></li></ul></nav>
+<main id="content">
+<h1>Вернуть в турнир</h1>
+<p class="lead">Выбывший вернулся, или его исключили по ошибке.</p>
+<div class="short"><p><strong>Коротко.</strong> «Участники», выбрать выбывшего, «Вернуть в турнир». Откатывать историю не нужно.</p></div>
+<h2 id="что-сделать">Что сделать</h2>
+<ol><li>В разделе «Участники» выберите <span class="keep">выбывшего <b class="n" aria-label="номер 1 на снимке">1</b>:</span> он написан курсивом.</li><li>Нажмите «Вернуть в <span class="keep">турнир» <b class="n" aria-label="номер 2 на снимке">2</b>.</span></li></ol>
+<figure class="window"><a href="img/withdraw-entrants.png"><img src="img/withdraw-entrants.png" width="997" height="621" alt="Кнопка появляется, когда выбран выбывший" loading="lazy"></a><figcaption>Кнопка появляется, когда выбран выбывший</figcaption></figure>
+<h2 id="швейцарская-система">Швейцарская система</h2>
+<p>Если тур уже составлен без него, программа спросит, как быть с этим туром. Варианты те же, что у <a href="late-swiss.html">опоздавшего</a>: пара с тем, у кого <span class="keep">bye <b class="n" aria-label="номер 1 на снимке">1</b>,</span> bye, 0 очков или игра со следующего тура.</p>
+<figure class="dialog"><a href="img/return-window.png"><img src="img/return-window.png" width="539" height="343" alt="Возвращение во время тура 3" loading="lazy"></a><figcaption>Возвращение во время тура 3</figcaption></figure>
+<ul><li>Партии, сыгранные до ухода, как были в зачёте, так и остались.</li><li>За туры, составленные без него, 0 очков.</li><li>Неявки, которые появились из-за выбывания, остаются. Если он на самом деле играл, внесите настоящий результат на экране того тура.</li></ul>
+<figure class="window"><a href="img/return-round3.png"><img src="img/return-round3.png" width="997" height="621" alt="Вернувшийся сразу получил пару" loading="lazy"></a><figcaption>Вернувшийся сразу получил пару</figcaption></figure>
+<h2 id="круговая-система">Круговая система</h2>
+<p>Расписание у него уже есть, поэтому выбирать нечего. Программа покажет, что произойдёт.</p>
+<figure class="dialog"><a href="img/return-rr-window.png"><img src="img/return-rr-window.png" width="519" height="296" alt="Возвращение в круговой турнир" loading="lazy"></a><figcaption>Возвращение в круговой турнир</figcaption></figure>
+<ul><li>Все партии, сыгранные до ухода, снова в зачёте и у него, и у соперников.</li><li>Последний начатый тур открывается снова, в нём нужен результат его партии.</li><li>Будущие партии снова ждут результата.</li><li>В прошедших турах остаётся неявка. Если партия всё-таки была, внесите результат поверх.</li></ul>
+<h2 id="место-уже-занял-другой">Место уже занял другой</h2>
+<p>Если в круговой номер выбывшего отдали новичку, вернуть выбывшего уже нельзя: номер занят. Остаётся откатить замену в <a href="history.html">«Истории»</a>, но вместе с ней отменятся и все более поздние действия.</p>
+<div class="steps"><a class="prev" href="withdraw.html"><span>Назад</span>Выбыл из турнира</a><a class="next" href="delete.html"><span>Дальше</span>Удалить участника</a></div>
+<footer>Руководство для версии 1.1.0. Имена на снимках выдуманы.</footer>
+</main>
+</div>
+<script src="search.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

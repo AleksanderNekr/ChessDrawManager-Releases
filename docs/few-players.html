@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мало участников — Chess Draw Manager</title>
+<meta name="description" content="Пришло меньше, чем ждали, и туров больше, чем соперников.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header>
+<button id="menu" aria-expanded="false" aria-controls="nav">Разделы</button>
+<a class="brand" href="./">Chess Draw Manager</a>
+<div class="search"><input id="q" type="search" placeholder="Поиск по руководству" aria-label="Поиск по руководству" autocomplete="off"><div id="found" hidden></div></div>
+<a class="out" href="guide.pdf">PDF</a>
+<a class="out" href="https://github.com/AleksanderNekr/ChessDrawManager-Releases/releases/latest">Скачать программу</a>
+</header>
+<div class="frame">
+<nav id="nav" aria-label="Разделы"><h2>Начало</h2><ul><li><a href="./">Главная</a></li><li><a href="install.html">Установка и первый запуск</a></li><li><a href="create.html">Создать турнир</a></li></ul><h2>Обычный турнир</h2><ul><li><a href="entrants.html">Внести участников</a></li><li><a href="teams.html">Команды и составы</a></li><li><a href="groups.html">Группы и зачёты</a></li><li><a href="round-robin.html">Круговой турнир</a></li><li><a href="swiss.html">Швейцарская система</a></li><li><a href="results.html">Результаты тура</a></li><li><a href="team-match.html">Командный матч</a></li><li><a href="standings.html">Положение и показатели</a></li><li><a href="print.html">Печать и отчёты</a></li><li><a href="finish.html">Завершить турнир</a></li></ul><h2>Кого-то нет</h2><ul><li><a href="absence.html">Кого нет: что нажать</a></li><li><a href="absent-before.html">Не пришёл до жеребьёвки</a></li><li><a href="no-show.html">Не явился на партию</a></li><li><a href="late-swiss.html">Опоздал: швейцарская система</a></li><li><a href="late-round-robin.html">Опоздал: круговая система</a></li><li><a href="skip-round.html">Пропускает тур</a></li><li><a href="withdraw.html">Выбыл из турнира</a></li><li><a href="return.html">Вернуть в турнир</a></li><li><a href="delete.html">Удалить участника</a></li><li><a href="team-absence.html">Отсутствия в командном турнире</a></li></ul><h2>Ошибки и правки</h2><ul><li><a href="past-result.html">Ошибка в прошлом туре</a></li><li><a href="cancel-round.html">Отменить жеребьёвку или тур</a></li><li><a href="edit-pairs.html">Поменять соперников или цвета</a></li><li><a href="history.html">История и откат</a></li><li><a href="questions.html">Жёлтая полоса и «Вопросы»</a></li><li><a href="backup.html">Компьютер сломался или файл пропал</a></li></ul><h2>Особые случаи</h2><ul><li><a href="bye.html">Bye: участник без соперника</a></li><li><a href="playoffs.html">Поровну на призовом месте</a></li><li><a href="few-players.html" aria-current=page>Мало участников</a></li><li><a href="subgroups.html">Большие группы с подгруппами</a></li></ul></nav>
+<main id="content">
+<h1>Мало участников</h1>
+<p class="lead">Пришло меньше, чем ждали, и туров больше, чем соперников.</p>
+<div class="short"><p><strong>Коротко.</strong> Если соперников не больше, чем туров, перейдите на круговую систему.</p></div>
+<p>В швейцарской системе двое не встречаются дважды. Если туров столько же или больше, чем соперников, пары скоро закончатся. Программа заметит это до жеребьёвки.</p>
+<figure class="window"><a href="img/few-rounds.png"><img src="img/few-rounds.png" width="997" height="621" alt="Пять участников и семь туров" loading="lazy"></a><figcaption>Пять участников и семь туров</figcaption></figure>
+<h2 id="перейти-на-круговую">Перейти на круговую</h2>
+<ol><li>Нажмите «Перейти на круговую <span class="keep">систему…» <b class="n" aria-label="номер 1 на снимке">1</b></span> на экране «Туры» или согласитесь, когда программа предложит это сама.</li><li>Прочитайте, что изменится: число туров, показатели и очки за свободный тур.</li><li><span class="keep">Подтвердите <b class="n" aria-label="номер 1 на снимке">1</b>.</span></li></ol>
+<figure class="dialog"><a href="img/few-switch.png"><img src="img/few-switch.png" width="519" height="306" alt="Что изменится" loading="lazy"></a><figcaption>Что изменится</figcaption></figure>
+<p>Участники, команды и группы сохранятся. Дальше проведите <a href="round-robin.html">жребий номеров</a>.</p>
+<h2 id="другие-варианты">Другие варианты</h2>
+<ul><li><strong>Уменьшить число туров</strong> в разделе «Турнир». На восьмерых хватит 3–4 туров.</li><li><strong>Два круга.</strong> Если участников четверо или меньше, в круговой можно сыграть каждому с каждым дважды, белыми и чёрными.</li></ul>
+<h2 id="участники-ушли-посреди-турнира">Участники ушли посреди турнира</h2>
+<p>Если осталось слишком мало игроков, чтобы составить пару без повторов, уменьшите число туров и завершите турнир раньше. Сделать это можно в разделе «Турнир» и во время игры.</p>
+<div class="steps"><a class="prev" href="playoffs.html"><span>Назад</span>Поровну на призовом месте</a><a class="next" href="subgroups.html"><span>Дальше</span>Большие группы с подгруппами</a></div>
+<footer>Руководство для версии 1.1.0. Имена на снимках выдуманы.</footer>
+</main>
+</div>
+<script src="search.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

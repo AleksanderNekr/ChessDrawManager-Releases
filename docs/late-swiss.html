@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Опоздал: швейцарская система — Chess Draw Manager</title>
+<meta name="description" content="Пары уже составлены, и приходит новый участник.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header>
+<button id="menu" aria-expanded="false" aria-controls="nav">Разделы</button>
+<a class="brand" href="./">Chess Draw Manager</a>
+<div class="search"><input id="q" type="search" placeholder="Поиск по руководству" aria-label="Поиск по руководству" autocomplete="off"><div id="found" hidden></div></div>
+<a class="out" href="guide.pdf">PDF</a>
+<a class="out" href="https://github.com/AleksanderNekr/ChessDrawManager-Releases/releases/latest">Скачать программу</a>
+</header>
+<div class="frame">
+<nav id="nav" aria-label="Разделы"><h2>Начало</h2><ul><li><a href="./">Главная</a></li><li><a href="install.html">Установка и первый запуск</a></li><li><a href="create.html">Создать турнир</a></li></ul><h2>Обычный турнир</h2><ul><li><a href="entrants.html">Внести участников</a></li><li><a href="teams.html">Команды и составы</a></li><li><a href="groups.html">Группы и зачёты</a></li><li><a href="round-robin.html">Круговой турнир</a></li><li><a href="swiss.html">Швейцарская система</a></li><li><a href="results.html">Результаты тура</a></li><li><a href="team-match.html">Командный матч</a></li><li><a href="standings.html">Положение и показатели</a></li><li><a href="print.html">Печать и отчёты</a></li><li><a href="finish.html">Завершить турнир</a></li></ul><h2>Кого-то нет</h2><ul><li><a href="absence.html">Кого нет: что нажать</a></li><li><a href="absent-before.html">Не пришёл до жеребьёвки</a></li><li><a href="no-show.html">Не явился на партию</a></li><li><a href="late-swiss.html" aria-current=page>Опоздал: швейцарская система</a></li><li><a href="late-round-robin.html">Опоздал: круговая система</a></li><li><a href="skip-round.html">Пропускает тур</a></li><li><a href="withdraw.html">Выбыл из турнира</a></li><li><a href="return.html">Вернуть в турнир</a></li><li><a href="delete.html">Удалить участника</a></li><li><a href="team-absence.html">Отсутствия в командном турнире</a></li></ul><h2>Ошибки и правки</h2><ul><li><a href="past-result.html">Ошибка в прошлом туре</a></li><li><a href="cancel-round.html">Отменить жеребьёвку или тур</a></li><li><a href="edit-pairs.html">Поменять соперников или цвета</a></li><li><a href="history.html">История и откат</a></li><li><a href="questions.html">Жёлтая полоса и «Вопросы»</a></li><li><a href="backup.html">Компьютер сломался или файл пропал</a></li></ul><h2>Особые случаи</h2><ul><li><a href="bye.html">Bye: участник без соперника</a></li><li><a href="playoffs.html">Поровну на призовом месте</a></li><li><a href="few-players.html">Мало участников</a></li><li><a href="subgroups.html">Большие группы с подгруппами</a></li></ul></nav>
+<main id="content">
+<h1>Опоздал: швейцарская система</h1>
+<p class="lead">Пары уже составлены, и приходит новый участник.</p>
+<div class="short"><p><strong>Коротко.</strong> «Участники», «Опоздавший…», имя, затем решите, что он делает в текущем туре. Остальные пары не изменятся.</p></div>
+<h2 id="что-сделать">Что сделать</h2>
+<ol><li>В разделе «Участники» нажмите <span class="keep">«Опоздавший…» <b class="n" aria-label="номер 1 на снимке">1</b>.</span></li></ol>
+<figure class="window"><a href="img/late-button.png"><img src="img/late-button.png" width="997" height="621" alt="Во время турнира новичков добавляет эта кнопка" loading="lazy"></a><figcaption>Во время турнира новичков добавляет эта кнопка</figcaption></figure>
+<ol start="2"><li>Впишите <span class="keep">имя <b class="n" aria-label="номер 1 на снимке">1</b>.</span></li><li>Выберите, что он получит за тур, пары которого уже <span class="keep">составлены <b class="n" aria-label="номер 2 на снимке">2</b>.</span></li><li>Нажмите <span class="keep">«Добавить» <b class="n" aria-label="номер 3 на снимке">3</b>.</span></li></ol>
+<figure class="dialog"><a href="img/late-swiss-window.png"><img src="img/late-swiss-window.png" width="559" height="419" alt="Участников было нечётное число, поэтому соперник для новичка есть" loading="lazy"></a><figcaption>Участников было нечётное число, поэтому соперник для новичка есть</figcaption></figure>
+<h2 id="какой-вариант-выбрать">Какой вариант выбрать</h2>
+<div class="table"><table><thead><tr><th>Вариант</th><th>Когда подходит</th><th>Очки за этот тур</th></tr></thead><tbody><tr><td>Пара в текущем туре</td><td>кто-то свободен от игры, и партию ещё успеют сыграть</td><td>сколько наиграет</td></tr><tr><td>Bye, 1 очко</td><td>соперника нет не по его вине, а регламент это разрешает</td><td>1</td></tr><tr><td>Bye, 0,5 очка</td><td>компромисс, если он есть в регламенте</td><td>0,5</td></tr><tr><td>Без соперника</td><td>регламент ничего не обещает опоздавшим</td><td>0</td></tr><tr><td>Не добавлять в этот тур</td><td>тур почти сыгран</td><td>0</td></tr></tbody></table></div>
+<p>Если выбрать пару, участник, у которого был bye, лишится очка за него, зато сыграет <span class="keep">партию <b class="n" aria-label="номер 1 на снимке">1</b>.</span></p>
+<figure class="window"><a href="img/late-swiss-round.png"><img src="img/late-swiss-round.png" width="997" height="621" alt="Новичок сел играть с тем, кто был свободен" loading="lazy"></a><figcaption>Новичок сел играть с тем, кто был свободен</figcaption></figure>
+<h2 id="свободного-соперника-нет">Свободного соперника нет</h2>
+<p>Если играющих поровну, пары для новичка нет, и программа её не предложит. Остаются <span class="keep">bye <b class="n" aria-label="номер 1 на снимке">1</b>,</span> 0 очков или игра со следующего <span class="keep">тура <b class="n" aria-label="номер 2 на снимке">2</b>.</span></p>
+<figure class="dialog"><a href="img/late-swiss-even.png"><img src="img/late-swiss-even.png" width="559" height="369" alt="Чётное число участников" loading="lazy"></a><figcaption>Чётное число участников</figcaption></figure>
+<h2 id="что-с-номером-и-очками">Что с номером и очками</h2>
+<ul><li>Новичок получает последний стартовый номер, номера остальных не меняются.</li><li>За прошлые туры у него 0 очков. Если регламент даёт за них половину, исправьте это через <a href="skip-round.html">«Пропускает тур…»</a>.</li><li>В следующую жеребьёвку он попадает вместе со всеми.</li></ul>
+<h2 id="пришёл-прямо-перед-жеребьёвкой">Пришёл прямо перед жеребьёвкой</h2>
+<p>В окне «Кто играет» есть такая же кнопка <span class="keep">«Опоздавший…» <b class="n" aria-label="номер 1 на снимке">1</b>.</span> Добавьте его там, и он сразу получит пару в новом туре.</p>
+<figure class="dialog"><a href="img/late-roster.png"><img src="img/late-roster.png" width="757" height="641" alt="Перед жеребьёвкой тура 3" loading="lazy"></a><figcaption>Перед жеребьёвкой тура 3</figcaption></figure>
+<h2 id="закрыли-окно-и-забыли">Закрыли окно и забыли</h2>
+<p>Программа запомнит введённое имя и покажет жёлтую <span class="keep">полосу <b class="n" aria-label="номер 1 на снимке">1</b>.</span> Кнопка «Решить…» вернёт к этому окну.</p>
+<figure class="window"><a href="img/late-question.png"><img src="img/late-question.png" width="997" height="621" alt="Напоминание о нерешённом" loading="lazy"></a><figcaption>Напоминание о нерешённом</figcaption></figure>
+<div class="steps"><a class="prev" href="no-show.html"><span>Назад</span>Не явился на партию</a><a class="next" href="late-round-robin.html"><span>Дальше</span>Опоздал: круговая система</a></div>
+<footer>Руководство для версии 1.1.0. Имена на снимках выдуманы.</footer>
+</main>
+</div>
+<script src="search.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

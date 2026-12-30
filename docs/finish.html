@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Завершить турнир — Chess Draw Manager</title>
+<meta name="description" content="Проверка, награждение и итоговый протокол.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header>
+<button id="menu" aria-expanded="false" aria-controls="nav">Разделы</button>
+<a class="brand" href="./">Chess Draw Manager</a>
+<div class="search"><input id="q" type="search" placeholder="Поиск по руководству" aria-label="Поиск по руководству" autocomplete="off"><div id="found" hidden></div></div>
+<a class="out" href="guide.pdf">PDF</a>
+<a class="out" href="https://github.com/AleksanderNekr/ChessDrawManager-Releases/releases/latest">Скачать программу</a>
+</header>
+<div class="frame">
+<nav id="nav" aria-label="Разделы"><h2>Начало</h2><ul><li><a href="./">Главная</a></li><li><a href="install.html">Установка и первый запуск</a></li><li><a href="create.html">Создать турнир</a></li></ul><h2>Обычный турнир</h2><ul><li><a href="entrants.html">Внести участников</a></li><li><a href="teams.html">Команды и составы</a></li><li><a href="groups.html">Группы и зачёты</a></li><li><a href="round-robin.html">Круговой турнир</a></li><li><a href="swiss.html">Швейцарская система</a></li><li><a href="results.html">Результаты тура</a></li><li><a href="team-match.html">Командный матч</a></li><li><a href="standings.html">Положение и показатели</a></li><li><a href="print.html">Печать и отчёты</a></li><li><a href="finish.html" aria-current=page>Завершить турнир</a></li></ul><h2>Кого-то нет</h2><ul><li><a href="absence.html">Кого нет: что нажать</a></li><li><a href="absent-before.html">Не пришёл до жеребьёвки</a></li><li><a href="no-show.html">Не явился на партию</a></li><li><a href="late-swiss.html">Опоздал: швейцарская система</a></li><li><a href="late-round-robin.html">Опоздал: круговая система</a></li><li><a href="skip-round.html">Пропускает тур</a></li><li><a href="withdraw.html">Выбыл из турнира</a></li><li><a href="return.html">Вернуть в турнир</a></li><li><a href="delete.html">Удалить участника</a></li><li><a href="team-absence.html">Отсутствия в командном турнире</a></li></ul><h2>Ошибки и правки</h2><ul><li><a href="past-result.html">Ошибка в прошлом туре</a></li><li><a href="cancel-round.html">Отменить жеребьёвку или тур</a></li><li><a href="edit-pairs.html">Поменять соперников или цвета</a></li><li><a href="history.html">История и откат</a></li><li><a href="questions.html">Жёлтая полоса и «Вопросы»</a></li><li><a href="backup.html">Компьютер сломался или файл пропал</a></li></ul><h2>Особые случаи</h2><ul><li><a href="bye.html">Bye: участник без соперника</a></li><li><a href="playoffs.html">Поровну на призовом месте</a></li><li><a href="few-players.html">Мало участников</a></li><li><a href="subgroups.html">Большие группы с подгруппами</a></li></ul></nav>
+<main id="content">
+<h1>Завершить турнир</h1>
+<p class="lead">Проверка, награждение и итоговый протокол.</p>
+<h2 id="1-проверить">1. Проверить</h2>
+<p>В разделе «Турнир» нажмите «Проверить <span class="keep">турнир» <b class="n" aria-label="номер 1 на снимке">1</b>.</span> Программа найдёт пустые результаты, поделённые призовые места и другие огрехи.</p>
+<figure class="window"><a href="img/finish-section.png"><img src="img/finish-section.png" width="997" height="621" alt="Кнопки внизу раздела «Турнир»" loading="lazy"></a><figcaption>Кнопки внизу раздела «Турнир»</figcaption></figure>
+<h2 id="2-решить-вопросы-о-местах">2. Решить вопросы о местах</h2>
+<p>Если призовое место делят, вверху экрана появится жёлтая полоса. Что делать, описано на странице <a href="playoffs.html">«Поровну на призовом месте»</a>. Завершить турнир можно и с поделёнными местами, если так решено регламентом.</p>
+<h2 id="3-завершить">3. Завершить</h2>
+<p>Нажмите «Завершить <span class="keep">турнир…» <b class="n" aria-label="номер 2 на снимке">2</b></span> и подтвердите. Места закрепятся, а файл станет открываться только для просмотра.</p>
+<figure class="dialog"><a href="img/finish-window.png"><img src="img/finish-window.png" width="559" height="278" alt="Последняя проверка перед завершением" loading="lazy"></a><figcaption>Последняя проверка перед завершением</figcaption></figure>
+<p>Сразу после этого программа предложит напечатать итоговые таблицы. Итоговый протокол есть и в «Отчётах».</p>
+<figure class="window"><a href="img/report-final.png"><img src="img/report-final.png" width="997" height="621" alt="Итоговый протокол с доп. встречами и подписью судьи" loading="lazy"></a><figcaption>Итоговый протокол с доп. встречами и подписью судьи</figcaption></figure>
+<h2 id="нашли-ошибку-после-завершения">Нашли ошибку после завершения</h2>
+<p>Нажмите «Вернуть в <span class="keep">работу» <b class="n" aria-label="номер 1 на снимке">1</b></span> в разделе «Турнир», исправьте и завершите снова.</p>
+<figure class="window"><a href="img/finished.png"><img src="img/finished.png" width="997" height="621" alt="Турнир завершён" loading="lazy"></a><figcaption>Турнир завершён</figcaption></figure>
+<h2 id="kategorii">Категории для награждения</h2>
+<p>Нужно наградить лучшую девочку или самого молодого участника? Для этого есть категории. На жеребьёвку и места они не влияют, и один участник может быть сразу в нескольких.</p>
+<ol><li>Откройте меню <span class="keep">«⋯» <b class="n" aria-label="номер 1 на снимке">1</b></span> справа вверху и выберите «Добавить <span class="keep">категорию…» <b class="n" aria-label="номер 2 на снимке">2</b>.</span></li></ol>
+<figure class="window"><a href="img/more-menu.png"><img src="img/more-menu.png" width="1127" height="621" alt="Меню турнира" loading="lazy"></a><figcaption>Меню турнира</figcaption></figure>
+<ol start="2"><li>Впишите <span class="keep">название <b class="n" aria-label="номер 1 на снимке">1</b></span> и выберите, что <span class="keep">награждаете <b class="n" aria-label="номер 2 на снимке">2</b>:</span> зачёт с местами или номинацию с одним победителем.</li><li>Задайте условия: пол, год рождения, разряд. Нажмите <span class="keep">«Добавить» <b class="n" aria-label="номер 3 на снимке">3</b>.</span></li></ol>
+<figure class="dialog"><a href="img/award-window.png"><img src="img/award-window.png" width="479" height="416" alt="Категория «Девушки»" loading="lazy"></a><figcaption>Категория «Девушки»</figcaption></figure>
+<p>Слева появится раздел «Категории» с готовыми местами.</p>
+<figure class="window"><a href="img/awards.png"><img src="img/awards.png" width="997" height="621" alt="Места в категории" loading="lazy"></a><figcaption>Места в категории</figcaption></figure>
+<div class="steps"><a class="prev" href="print.html"><span>Назад</span>Печать и отчёты</a><a class="next" href="absence.html"><span>Дальше</span>Кого нет: что нажать</a></div>
+<footer>Руководство для версии 1.1.0. Имена на снимках выдуманы.</footer>
+</main>
+</div>
+<script src="search.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

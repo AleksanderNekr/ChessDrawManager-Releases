@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Печать и отчёты — Chess Draw Manager</title>
+<meta name="description" content="Пары, таблицы, протокол, файлы для Excel и PDF.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header>
+<button id="menu" aria-expanded="false" aria-controls="nav">Разделы</button>
+<a class="brand" href="./">Chess Draw Manager</a>
+<div class="search"><input id="q" type="search" placeholder="Поиск по руководству" aria-label="Поиск по руководству" autocomplete="off"><div id="found" hidden></div></div>
+<a class="out" href="guide.pdf">PDF</a>
+<a class="out" href="https://github.com/AleksanderNekr/ChessDrawManager-Releases/releases/latest">Скачать программу</a>
+</header>
+<div class="frame">
+<nav id="nav" aria-label="Разделы"><h2>Начало</h2><ul><li><a href="./">Главная</a></li><li><a href="install.html">Установка и первый запуск</a></li><li><a href="create.html">Создать турнир</a></li></ul><h2>Обычный турнир</h2><ul><li><a href="entrants.html">Внести участников</a></li><li><a href="teams.html">Команды и составы</a></li><li><a href="groups.html">Группы и зачёты</a></li><li><a href="round-robin.html">Круговой турнир</a></li><li><a href="swiss.html">Швейцарская система</a></li><li><a href="results.html">Результаты тура</a></li><li><a href="team-match.html">Командный матч</a></li><li><a href="standings.html">Положение и показатели</a></li><li><a href="print.html" aria-current=page>Печать и отчёты</a></li><li><a href="finish.html">Завершить турнир</a></li></ul><h2>Кого-то нет</h2><ul><li><a href="absence.html">Кого нет: что нажать</a></li><li><a href="absent-before.html">Не пришёл до жеребьёвки</a></li><li><a href="no-show.html">Не явился на партию</a></li><li><a href="late-swiss.html">Опоздал: швейцарская система</a></li><li><a href="late-round-robin.html">Опоздал: круговая система</a></li><li><a href="skip-round.html">Пропускает тур</a></li><li><a href="withdraw.html">Выбыл из турнира</a></li><li><a href="return.html">Вернуть в турнир</a></li><li><a href="delete.html">Удалить участника</a></li><li><a href="team-absence.html">Отсутствия в командном турнире</a></li></ul><h2>Ошибки и правки</h2><ul><li><a href="past-result.html">Ошибка в прошлом туре</a></li><li><a href="cancel-round.html">Отменить жеребьёвку или тур</a></li><li><a href="edit-pairs.html">Поменять соперников или цвета</a></li><li><a href="history.html">История и откат</a></li><li><a href="questions.html">Жёлтая полоса и «Вопросы»</a></li><li><a href="backup.html">Компьютер сломался или файл пропал</a></li></ul><h2>Особые случаи</h2><ul><li><a href="bye.html">Bye: участник без соперника</a></li><li><a href="playoffs.html">Поровну на призовом месте</a></li><li><a href="few-players.html">Мало участников</a></li><li><a href="subgroups.html">Большие группы с подгруппами</a></li></ul></nav>
+<main id="content">
+<h1>Печать и отчёты</h1>
+<p class="lead">Пары, таблицы, протокол, файлы для Excel и PDF.</p>
+<p>Пары тура и положение печатаются прямо со своих экранов кнопкой «Печать». Всё остальное собрано в разделе «Отчёты»: слева видно готовый лист, справа выбирают документ и его вид.</p>
+<figure class="window"><a href="img/report-pairs.png"><img src="img/report-pairs.png" width="997" height="621" alt="Список пар в разделе «Отчёты»" loading="lazy"></a><figcaption>Список пар в разделе «Отчёты»</figcaption></figure>
+<div class="table"><table><thead><tr><th>Документ</th><th>Когда нужен</th></tr></thead><tbody><tr><td>Список участников</td><td>после регистрации, на проверку фамилий</td></tr><tr><td>Пары тура</td><td>перед каждым туром, на стену</td></tr><tr><td>Пары по алфавиту</td><td>если участников много: свою фамилию найти быстрее</td></tr><tr><td>Кросс-таблица</td><td>в круговом турнире, чтобы видеть все партии</td></tr><tr><td>Положение</td><td>после каждого тура</td></tr><tr><td>Командный зачёт</td><td>в турнирах с командами</td></tr><tr><td>Итоговый протокол</td><td>после последнего тура, с подписью судьи</td></tr></tbody></table></div>
+<h2 id="настроить-лист">Настроить лист</h2>
+<p>Галочками справа включают столбцы, шапку и подпись судьи. Границы столбцов можно двигать мышью прямо на листе. Программа запомнит вид каждого документа для этого турнира.</p>
+<h2 id="убрать-выбывших-с-листа">Убрать выбывших с листа</h2>
+<p>Галочка <span class="keep">«Выбывшие» <b class="n" aria-label="номер 1 на снимке">1</b></span> убирает их из таблицы. Тех, кто не пришёл совсем, программа не печатает и так. Кнопка «Не <span class="keep">печатать…» <b class="n" aria-label="номер 2 на снимке">2</b></span> скрывает любого участника по выбору. Места остальных при этом не меняются.</p>
+<figure class="window"><a href="img/report-withdrawn.png"><img src="img/report-withdrawn.png" width="997" height="621" alt="Кто попадёт на лист" loading="lazy"></a><figcaption>Кто попадёт на лист</figcaption></figure>
+<h2 id="сохранить-в-файл">Сохранить в файл</h2>
+<ul><li><strong>PDF</strong>: «Печать…», затем принтер «Microsoft Print to PDF».</li><li><strong>Excel или веб-страница</strong>: кнопка «В файл…».</li></ul>
+<h2 id="всё-сразу-после-турнира">Всё сразу после турнира</h2>
+<p>«Набор итоговых таблиц…» печатает несколько документов подряд. Это же окно появится само, когда вы завершите турнир.</p>
+<figure class="dialog"><a href="img/print-set.png"><img src="img/print-set.png" width="459" height="316" alt="Набор итоговых таблиц" loading="lazy"></a><figcaption>Набор итоговых таблиц</figcaption></figure>
+<div class="steps"><a class="prev" href="standings.html"><span>Назад</span>Положение и показатели</a><a class="next" href="finish.html"><span>Дальше</span>Завершить турнир</a></div>
+<footer>Руководство для версии 1.1.0. Имена на снимках выдуманы.</footer>
+</main>
+</div>
+<script src="search.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

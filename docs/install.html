@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Установка и первый запуск — Chess Draw Manager</title>
+<meta name="description" content="Как поставить программу, что ответить Windows и где лежат турниры.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header>
+<button id="menu" aria-expanded="false" aria-controls="nav">Разделы</button>
+<a class="brand" href="./">Chess Draw Manager</a>
+<div class="search"><input id="q" type="search" placeholder="Поиск по руководству" aria-label="Поиск по руководству" autocomplete="off"><div id="found" hidden></div></div>
+<a class="out" href="guide.pdf">PDF</a>
+<a class="out" href="https://github.com/AleksanderNekr/ChessDrawManager-Releases/releases/latest">Скачать программу</a>
+</header>
+<div class="frame">
+<nav id="nav" aria-label="Разделы"><h2>Начало</h2><ul><li><a href="./">Главная</a></li><li><a href="install.html" aria-current=page>Установка и первый запуск</a></li><li><a href="create.html">Создать турнир</a></li></ul><h2>Обычный турнир</h2><ul><li><a href="entrants.html">Внести участников</a></li><li><a href="teams.html">Команды и составы</a></li><li><a href="groups.html">Группы и зачёты</a></li><li><a href="round-robin.html">Круговой турнир</a></li><li><a href="swiss.html">Швейцарская система</a></li><li><a href="results.html">Результаты тура</a></li><li><a href="team-match.html">Командный матч</a></li><li><a href="standings.html">Положение и показатели</a></li><li><a href="print.html">Печать и отчёты</a></li><li><a href="finish.html">Завершить турнир</a></li></ul><h2>Кого-то нет</h2><ul><li><a href="absence.html">Кого нет: что нажать</a></li><li><a href="absent-before.html">Не пришёл до жеребьёвки</a></li><li><a href="no-show.html">Не явился на партию</a></li><li><a href="late-swiss.html">Опоздал: швейцарская система</a></li><li><a href="late-round-robin.html">Опоздал: круговая система</a></li><li><a href="skip-round.html">Пропускает тур</a></li><li><a href="withdraw.html">Выбыл из турнира</a></li><li><a href="return.html">Вернуть в турнир</a></li><li><a href="delete.html">Удалить участника</a></li><li><a href="team-absence.html">Отсутствия в командном турнире</a></li></ul><h2>Ошибки и правки</h2><ul><li><a href="past-result.html">Ошибка в прошлом туре</a></li><li><a href="cancel-round.html">Отменить жеребьёвку или тур</a></li><li><a href="edit-pairs.html">Поменять соперников или цвета</a></li><li><a href="history.html">История и откат</a></li><li><a href="questions.html">Жёлтая полоса и «Вопросы»</a></li><li><a href="backup.html">Компьютер сломался или файл пропал</a></li></ul><h2>Особые случаи</h2><ul><li><a href="bye.html">Bye: участник без соперника</a></li><li><a href="playoffs.html">Поровну на призовом месте</a></li><li><a href="few-players.html">Мало участников</a></li><li><a href="subgroups.html">Большие группы с подгруппами</a></li></ul></nav>
+<main id="content">
+<h1>Установка и первый запуск</h1>
+<p class="lead">Как поставить программу, что ответить Windows и где лежат турниры.</p>
+<p>Программа работает в Windows 10 (начиная с версии 1607) и Windows 11. Интернет нужен только чтобы скачать установщик и обновления, турнир идёт без него. Права администратора не нужны.</p>
+<h2 id="установить">Установить</h2>
+<ol><li>Откройте <a href="https://github.com/AleksanderNekr/ChessDrawManager-Releases/releases/latest">страницу загрузок</a> и скачайте файл <kbd>ChessDrawManager-Setup</kbd> с номером версии. Если Windows 32-разрядная, берите файл с <kbd>x86</kbd> в имени.</li><li>Запустите его. Программа не подписана платным сертификатом, поэтому Windows может показать синее окно «Система Windows защитила ваш компьютер». Нажмите «Подробнее», затем «Выполнить в любом случае».</li><li>Дойдите до конца установки и откройте программу.</li></ol>
+<div class="note"><p><strong>Проверьте компьютер заранее.</strong> Поставьте программу за день до турнира, создайте пробный турнир и напечатайте одну страницу. Так вы заранее узнаете, что принтер работает.</p></div>
+<h2 id="главный-экран">Главный экран</h2>
+<p>На вкладке <span class="keep">«Турниры» <b class="n" aria-label="номер 2 на снимке">2</b></span> собраны все турниры с этого компьютера: какие ещё не начаты, какой тур идёт, какие завершены. Двойной щелчок открывает турнир в отдельной вкладке, открытых турниров может быть несколько.</p>
+<figure class="window"><a href="img/start.png"><img src="img/start.png" width="997" height="621" alt="Вкладка «Турниры». Новый турнир создаёт кнопка" loading="lazy"></a><figcaption>Вкладка «Турниры». Новый турнир создаёт <span class="keep">кнопка <b class="n" aria-label="номер 1 на снимке">1</b></span></figcaption></figure>
+<h2 id="настроить-один-раз">Настроить один раз</h2>
+<p>Откройте «Настройки» внизу экрана.</p>
+<ul><li><strong>Общие.</strong> Папка, в которой появляются новые турниры, город и главный судья. Город и судья подставляются в каждый новый турнир.</li><li><strong>Копии турниров.</strong> Выберите вторую папку на флешке, и программа будет сама держать там свежую копию. Зачем это нужно, рассказано на странице <a href="backup.html">«Компьютер сломался или файл пропал»</a>.</li><li><strong>Печать.</strong> Поля и размер шрифта для новых документов.</li></ul>
+<figure class="dialog"><a href="img/settings-0.png"><img src="img/settings-0.png" width="699" height="523" alt="Общие настройки" loading="lazy"></a><figcaption>Общие настройки</figcaption></figure>
+<h2 id="обновления">Обновления</h2>
+<p>Если есть интернет, при запуске программа узнаёт о новой версии, и вверху окна появляется кнопка с её номером. Нажмите её, посмотрите список изменений и выберите «Скачать», а когда будет удобно, «Закрыть и установить». Сама программа без вас не обновится. Турниры и настройки останутся на месте.</p>
+<p>Если турнир ведут на нескольких компьютерах, обновляйте их вместе: файл из новой версии старая может не открыть.</p>
+<div class="steps"><a class="prev" href="./"><span>Назад</span>Главная</a><a class="next" href="create.html"><span>Дальше</span>Создать турнир</a></div>
+<footer>Руководство для версии 1.1.0. Имена на снимках выдуманы.</footer>
+</main>
+</div>
+<script src="search.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
